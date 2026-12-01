@@ -1,0 +1,27 @@
+{
+ "clave": "1044|8004330008-2026-0011604|Diputació de Tarragona",
+ "expediente": "8004330008-2026-0011604",
+ "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "PCA_8004330008_2026_0011604.pdf",
+   "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833707/406E60BB62A68B7FB33DFBB90FC218CB",
+   "archivo": "PCAP1_PCA_8004330008_2026_0011604.pdf",
+   "bytes": 765579,
+   "paginas": 53,
+   "caracteres": 216960,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "PPT_8004330008_2026_0011604.pdf",
+   "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833708/F0D0A561A41B7722591273E3D01DBEE3",
+   "archivo": "PPT1_PPT_8004330008_2026_0011604.pdf",
+   "bytes": 132846,
+   "paginas": 8,
+   "caracteres": 22379,
+   "pags_sin_texto": []
+  }
+ ]
+}

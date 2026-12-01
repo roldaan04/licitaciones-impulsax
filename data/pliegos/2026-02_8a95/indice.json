@@ -1,0 +1,27 @@
+{
+ "clave": "1044|2026-02|Fundación Vitoria-Gasteiz Araba Mobility Lab-Director Gerente",
+ "expediente": "2026-02",
+ "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "PCAP_Comunicacion.pdf",
+   "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996675&R01HNoPortal=true",
+   "archivo": "PCAP1_PCAP_Comunicacion.pdf",
+   "bytes": 353481,
+   "paginas": 22,
+   "caracteres": 82562,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "PPTP_Comunicación.pdf",
+   "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996677&R01HNoPortal=true",
+   "archivo": "PPT1_PPTP_Comunicación.pdf",
+   "bytes": 199290,
+   "paginas": 11,
+   "caracteres": 29744,
+   "pags_sin_texto": []
+  }
+ ]
+}

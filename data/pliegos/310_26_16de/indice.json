@@ -1,0 +1,47 @@
+{
+ "clave": "643|310/26|Junta de Gobierno del Ayuntamiento de Santander",
+ "expediente": "310/26",
+ "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "Pliego de clausulas administrativas particulares.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=fK0uhojQdzpHk8Vw2lCmQOSiuWym3wTLoRJeFxHmrAWmYTqv%2BXpcdB%2B8g3Au7JHDcje16/RuggqotHDsiWeR921ji6hT9b%2BY5C4Yc/ciL1ht/o8fNevwsujgRzaBbugn",
+   "archivo": "PCAP1_Pliego_de_clausulas_administrativas_part.pdf",
+   "bytes": 494779,
+   "paginas": 38,
+   "caracteres": 162759,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "Pliego de prescripciones tecnicas.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4gMYFPFbisNH4/nvIJkihwSxBInHFPpFnHGSIzKk4j2azHt1spXCJeG4aCng7VxebkClBoLJ6Mhz6oTt/Oroh69VwHQOHGvSz0uCcW0zvnmB0nvVKRzfe4rpHcnlPhSZ",
+   "archivo": "PPT1_Pliego_de_prescripciones_tecnicas.pdf",
+   "bytes": 267433,
+   "paginas": 6,
+   "caracteres": 24591,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "ANEXO",
+   "nombre": "Cuadro de caracteristicas.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4NOq0sGdPZyckAU0h2gir3YP5pCpa6cQG8W252vOBsOHYUBQUPJbXIPU7oHDXjrvzkPKtiij7jQXQ/QN6uEI14CT0UpNA35RUjiSu%2Bb4xzi1aXEvq3KHa/AEHgtDrQw0",
+   "archivo": "ANEXO1_Cuadro_de_caracteristicas.pdf",
+   "bytes": 268306,
+   "paginas": 19,
+   "caracteres": 199208,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "ANEXO",
+   "nombre": "Anexos.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ni8vmjYGnY7TfhTmvCJxkJ1/hkVI1hxfUJlqfIu3oKVU/eyp%2BjN70DX7XR7x02Q38bJajAr3gaWgGEz8nOAqLXDQuhGXQZRR12JyDauA6EP3GVhXrFFqN7yFncy7YfRK",
+   "archivo": "ANEXO2_Anexos.pdf",
+   "bytes": 103744,
+   "paginas": 2,
+   "caracteres": 1598,
+   "pags_sin_texto": []
+  }
+ ]
+}

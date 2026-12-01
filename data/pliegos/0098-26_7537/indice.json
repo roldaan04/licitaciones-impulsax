@@ -1,0 +1,27 @@
+{
+ "clave": "643|0098-26|Dirección General de la Ciudad de las Artes y de las Ciencias S.A.",
+ "expediente": "0098-26",
+ "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pxmLNYJ%2FKRZ70UvEyYJSGw%3D%3D",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "CC 0098 -26 invitacion VEAM_firmado.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mijoR6FJT0PwkPQO3eY6d%2B9Jsp3iOIsG2YJgVUZZURc8XYgp4QAj81rTwW0sUm3LT7r84C6N2eP/t2MApQcIcqNBIzbp7os0zsYy8NE/bJYZyAJWGsSt0OzTSTyw9JAs",
+   "archivo": "PCAP1_CC_0098_-26_invitacion_VEAM_firmado.pdf",
+   "bytes": 547346,
+   "paginas": 11,
+   "caracteres": 24007,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "CC 0098 -26 invitacion VEAM_firmado.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mwEwjpzAqO/wkHc%2BB/eTCyEd5KgGApYbdaC/zPkof/vWg8rsLymQZSct6DzspXXd1WHbCUE1HVuqAwUfEqWKQ1v8PpnVZmMhCJWyQW839q3fdyQgZAdTm3EfcUAC7CJ6",
+   "archivo": "PPT1_CC_0098_-26_invitacion_VEAM_firmado.pdf",
+   "bytes": 547346,
+   "paginas": 11,
+   "caracteres": 24007,
+   "pags_sin_texto": []
+  }
+ ]
+}

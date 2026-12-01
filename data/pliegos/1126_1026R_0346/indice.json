@@ -1,0 +1,27 @@
+{
+ "clave": "643|1126.1026R|Presidencia de la Diputación Provincial de Cáceres",
+ "expediente": "1126.1026R",
+ "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1v7l5lkVrYeGCFcHcNGIlQ%3D%3D",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "4225520-PliegodeC-7CRCPCAP11261026R_SUBSANADOF.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QeM03088B25TepjEjOGgaNsQ2L1BaVFGjKP2l7Yn5/uVevJvHBDfXp03kaiKjywfq8GfuD5KARG9KeRLEXmZwy63QImuF0KjR5tVrqwSKYAC1/zDIE0Kw/PWNnLS0Z0z",
+   "archivo": "PCAP1_4225520-PliegodeC-7CRCPCAP11261026R_SUBS.pdf",
+   "bytes": 397102,
+   "paginas": 37,
+   "caracteres": 141702,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "4222935-Pliego-61PPTMegafoniaPintoressubsanado.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TFunwTPjTgAewV4BwdIWjY/3CeO5Twrg80FL3WkKvPvnHQlEq5mdJILlYuTXQn1aB4kxA60Icj4TkF5rmLoPdFXfcvNuxQTF2GTKNRMI3euB0nvVKRzfe4rpHcnlPhSZ",
+   "archivo": "PPT1_4222935-Pliego-61PPTMegafoniaPintoressub.pdf",
+   "bytes": 1421918,
+   "paginas": 15,
+   "caracteres": 33844,
+   "pags_sin_texto": []
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "clave": "643|2026000129/SERV/HAC|Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos",
+ "expediente": "2026000129/SERV/HAC",
+ "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "PCAP.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BMSrXeo9FCIJhH6IctqxW3TyQovt6xMBIk9B5YS7JYAUQV0suLumzgCFNxLMoWXqJrLlt1oQC%2BtUn3EcIyyIkb1qw/DRV%2Bt%2BLPANm%2BPVCbn3GVhXrFFqN7yFncy7YfRK",
+   "archivo": "PCAP1_PCAP.pdf",
+   "bytes": 317886,
+   "paginas": 33,
+   "caracteres": 86141,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "PPT.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8yDzkIgCD1zxpnb53qIszWxydg1XyYSqCerj1OdqslZPZ66gOw%2B798pFBRYcZqp941l92h4XYb8DS7PMw5doA5zasE8DXFjLn17kOkTX7Dxt/o8fNevwsujgRzaBbugn",
+   "archivo": "PPT1_PPT.pdf",
+   "bytes": 352742,
+   "paginas": 44,
+   "caracteres": 122711,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "ANEXO",
+   "nombre": "Dec Responsable.doc",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qfAhUXdnZmfU3kX3pFmG/G2nU0ueqbdZQH921qoB5zmKiK5/f3p5klxJQpUBr4h%2BLW6S8zHx5LBTYEWioO/06ZTDQ%2BRzhIftlBY4IFtNEpXfdyQgZAdTm3EfcUAC7CJ6",
+   "archivo": "ANEXO1_Dec_Responsable.doc",
+   "bytes": 36864
+  },
+  {
+   "tipo": "ANEXO",
+   "nombre": "Anexo II.doc",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=VQCBwUsben/Sh0D28rh/f%2BvYJKr10Ac0I0n9cfJe4OBVVjHZhPKi3raep3l1tYgispf06XL5CGL44%2BQ7fyMCWryLCeYxh2DvQg7UxQhPj%2Bd45ClyWkoJ44mKM70IFcOu",
+   "archivo": "ANEXO2_Anexo_II.doc",
+   "bytes": 54784
+  },
+  {
+   "tipo": "ANEXO",
+   "nombre": "Mod Proposicion.doc",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/XH%2BSt%2BQ%2BC5f%2BzSqLsdAr0QR3sJna0OdwTAAEHoiqxAESZHa82R5erDsRZIPFG1ezQNLJEdZmnHNHfKlPOGC3bj%2BqrmB0DzW%2B5p4tJyhObjfdyQgZAdTm3EfcUAC7CJ6",
+   "archivo": "ANEXO3_Mod_Proposicion.doc",
+   "bytes": 35840
+  }
+ ]
+}

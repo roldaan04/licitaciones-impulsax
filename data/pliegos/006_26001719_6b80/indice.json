@@ -1,0 +1,27 @@
+{
+ "clave": "1044|006_26001719|Institut de Cultura de Barcelona",
+ "expediente": "006_26001719",
+ "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "006_26001719 PCAP.pdf",
+   "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826009/E8190E4A7D8E7BD2CB13D6FB2B32D99A",
+   "archivo": "PCAP1_006_26001719_PCAP.pdf",
+   "bytes": 1242533,
+   "paginas": 65,
+   "caracteres": 204776,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "006_26001719 PPT.pdf",
+   "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826013/5B3033364B2C3E6B5036D7301CFB97A9",
+   "archivo": "PPT1_006_26001719_PPT.pdf",
+   "bytes": 328704,
+   "paginas": 23,
+   "caracteres": 57914,
+   "pags_sin_texto": []
+  }
+ ]
+}

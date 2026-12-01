@@ -1,0 +1,27 @@
+{
+ "clave": "643|2026CONTRA000112|Teniente de Alcalde de Contratación del Ayuntamiento de Antequera",
+ "expediente": "2026CONTRA000112",
+ "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qyvu%2BZ7rojcaF6cS8TCh%2FA%3D%3D",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "PCAP 2026-112.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2Bl0bg3tkbr33KSyq1vY4dExWnP369BokrlPLXB/fATmwD4hd82JT7lC6SabBcv5v5cJA3aw7reRgCOn2wrnT/vxeTid5BYlR%2BmqxcVV1pPJJOVDbGCDM%2BMigrvuVS7Rv",
+   "archivo": "PCAP1_PCAP_2026-112.pdf",
+   "bytes": 859635,
+   "paginas": 36,
+   "caracteres": 224137,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "PPT 2026-112.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3G3vQoC%2BSko6j12vE62hL7pFgUez6GH2Rd/XVPieLt2ZKzZYkepeRZz%2BmL4obRdiS2z77kWdi63oh6dxK3ktnkYYhCiI/9zd0GoRE/NB9uY//q7NB2iMZvNyf0xrJmjt",
+   "archivo": "PPT1_PPT_2026-112.pdf",
+   "bytes": 421947,
+   "paginas": 4,
+   "caracteres": 22312,
+   "pags_sin_texto": []
+  }
+ ]
+}

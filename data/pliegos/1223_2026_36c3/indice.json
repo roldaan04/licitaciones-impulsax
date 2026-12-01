@@ -1,0 +1,27 @@
+{
+ "clave": "1044|1223/2026|Ayuntamiento de Galdakao-Alcalde",
+ "expediente": "1223/2026",
+ "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso765570/es_doc/index.html",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "PCAP.pdf",
+   "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999367&R01HNoPortal=true",
+   "archivo": "PCAP1_PCAP.pdf",
+   "bytes": 1448104,
+   "paginas": 108,
+   "caracteres": 1223081,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "PPT.pdf",
+   "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999368&R01HNoPortal=true",
+   "archivo": "PPT1_PPT.pdf",
+   "bytes": 398306,
+   "paginas": 13,
+   "caracteres": 132711,
+   "pags_sin_texto": []
+  }
+ ]
+}

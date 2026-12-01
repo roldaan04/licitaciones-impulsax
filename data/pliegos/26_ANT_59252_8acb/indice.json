@@ -1,0 +1,54 @@
+{
+ "clave": "643|26/ANT/59252|Rectorado de la Universidad de Sevilla",
+ "expediente": "26/ANT/59252",
+ "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QbMA4HVOSVV9PLkba5eRog%3D%3D",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "03 PCAP.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=K7DqUoR/vq4ernjbruHTPxbcvHKzaAAQ0tYb5IFLBgeKptu9u27XzCS4OTzeFuG/z/0tnRACEhSPpNE4N2zBfw2LqpuA5xqnEew6YdJjdb4C1/zDIE0Kw/PWNnLS0Z0z",
+   "archivo": "PCAP1_03_PCAP.pdf",
+   "bytes": 257357,
+   "paginas": 21,
+   "caracteres": 58942,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "06 PPT.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=n2%2B1gp/CtdxkgKMD1hXRNrVwolo7Fa3Ig4V3EwQ4A%2B6gE94Xd0m/Ahc59l3wVdUrdIIagG3HKDz%2BGg3Ajb60QzJfQb3LqR3GB9XgQcJiyXj6CYyL7SIrUOBFfNf52ZqA",
+   "archivo": "PPT1_06_PPT.pdf",
+   "bytes": 202307,
+   "paginas": 1,
+   "caracteres": 2488,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "ANEXO",
+   "nombre": "05 Modelos PCAP.docx",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4%2BajQpcbYjjY6o13Mi2XgbICr9sKK%2BPwyDe7eFWBeNgwg57yKW0ZEZ/3MPMT2QowG4716Uof7TzrUQWj2asQYD/gMExttxhI//8c93iRXJe1aXEvq3KHa/AEHgtDrQw0",
+   "archivo": "ANEXO1_05_Modelos_PCAP.zip",
+   "bytes": 39336
+  },
+  {
+   "tipo": "ANEXO",
+   "nombre": "0 Autorizacion Admon Reajuste Anualidades.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1cdkRIcijSHgvYlNa1dFM%2BONFzN5m/m4Ww4wkkzZ4ITSDRQcbiUALSl9v6dQ90tICQcS9j3E3q6hC5zrhvf%2Bo3M/LqaG5du4kFe%2BmgMmENV45ClyWkoJ44mKM70IFcOu",
+   "archivo": "ANEXO2_0_Autorizacion_Admon_Reajuste_Anualidade.pdf",
+   "bytes": 233920,
+   "paginas": 1,
+   "caracteres": 1170,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "ANEXO",
+   "nombre": "04 ANEXOS PCAP.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=brX3wV%2B897xRCeVWAd4dZV39oulPO93yWZIZuwsgeQHKwDqxjuxPomrkZaWzzAzXfn%2BxCCPwsTd0Qjm/drL8h1QTO1immNJJK/6AmYaqcuDVTD3T98KC0nSgQFM0q%2B5s",
+   "archivo": "ANEXO3_04_ANEXOS_PCAP.pdf",
+   "bytes": 274551,
+   "paginas": 7,
+   "caracteres": 16409,
+   "pags_sin_texto": []
+  }
+ ]
+}

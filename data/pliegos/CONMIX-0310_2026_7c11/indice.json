@@ -1,0 +1,27 @@
+{
+ "clave": "1044|CONMIX-0310/2026|Ajuntament de Reus",
+ "expediente": "CONMIX-0310/2026",
+ "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "PCAP dilignciat.pdf",
+   "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831738/E999FA2A65356B7BF6DAA741DECA3B64",
+   "archivo": "PCAP1_PCAP_dilignciat.pdf",
+   "bytes": 628605,
+   "paginas": 63,
+   "caracteres": 189342,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "Plec prescripcions tècniques dilig.pdf",
+   "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831740/26E0714757E8ACC66A0232185C227FD5",
+   "archivo": "PPT1_Plec_prescripcions_tècniques_dilig.pdf",
+   "bytes": 324686,
+   "paginas": 47,
+   "caracteres": 121146,
+   "pags_sin_texto": []
+  }
+ ]
+}

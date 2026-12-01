@@ -1,0 +1,286 @@
+=== PÁGINA 1 ===
+  ASEPEYO=
+
+                                                                                                   Expte.: CP00155/2026
+                 Servicio de publicacién de ofertas de trabajo y busqueda en base de datos de candidatos a través de portal de
+                                          empleo para ASEPEYO, Mutua colaboradora con la Seguridad Social n°151.
+
+
+
+
+
+     Anexo I- Pliego de prescripciones técnicas
+
+
+
+                                                                          Exp.: CP00155/2026
+
+       Contratacion del Servicio de publicacion de ofertas de trabajo y busqueda en base
+      de datos de candidatos a través de  portal de empleo para ASEPEYO, Mutua
+       colaboradora con la Seguridad Social n°151.
+=== PÁGINA 2 ===
+d ASEPEYO
+
+
+                                                                                                   Expte.: CP00155/2026
+                 Servicio de publicacién de ofertas de trabajo y busqueda en base de datos de candidatos a través de portal de
+                                         empleo para ASEPEYO, Mutua colaboradora con la Seguridad Social n°151.
+
+
+
+
+
+                                           INDICE
+
+           1.- Objeto del pliego.
+
+        2.- Descripcion del servicio a prestar.
+
+                2.1. Condiciones generales
+                   2.2. Ajuste al perfil solicitado
+                   2.3. Informes y estadisticas
+                   2.4. Personal que realizara el servicio
+
+           3. Medios técnicos y materiales.
+
+          4.- Contenido de la oferta.
+=== PÁGINA 3 ===
+== ASEPEYO
+
+                                                                                                  Expte.. CP00155/2026
+                 Servicio de publicacion de ofertas de trabajo y busqueda en base de datos de candidatos a través de portal de
+                                         empleo para ASEPEYO, Mutua colaboradora con la Seguridad Social n°151.
+
+
+
+            1. Objeto del pliego.
+
+        Es objeto de este pliego es el establecimiento de las prescripciones técnicas por las que se va
+         a regir la contratacién de una empresa proveedora, especializada y con gran repercusion a
+           nivel nacional en la publicacién de ofertas de trabajo a través de la web, en las cuales puedan
+           inscribirse los/as candidatos/as que se ajusten a los requerimientos asociados a las vacantes
+        de empleo de ASEPEYO, Mutua Colaboradora con la Seguridad Social n° 151.
+
+           E! portal de empleo debe ejercer funciones de bolsa de empleo online, en el que se facilitara
+             el encuentro entre oferta   y demanda de empleo mediante el almacenamiento de los CV de los
+         candidatos, y de las ofertas de ASEPEYO en un formato estandarizado, facilmente accesible
+         a través de herramientas de filtrado. La web de empleo debe dar suficiente cobertura para dar
+         respuesta por si sola a la demanda total de vacantes que se produzcan en ASEPEYOa  lo
+          largo del afio a nivel nacional.
+
+
+            2.           del servicio a prestar           Descripcion
+
+           2.1. Condiciones generales
+
+            El servicio de portal de empleo debera incluir entre sus servicios como minimo:
+
+                   1.  Servicios de publicacion/gestién de ofertas/acceso a base de datos:
+
+                          a.  Insercién de las ofertas de empleo de ASEPEYO.
+
+                 El servicio debe permitir  la publicacion de ofertas por parte de varios usuarios,
+                   siendo los perfiles:
+
+
+
+
+
+                                -                      Gestor de contratacién, con el que existiran un total de 9 usuarios simultaneos
+                          distribuidos por todo el territorio nacional con posibilidad de publicar ofertas con
+                        claves y visualizaciones compartidas.
+
+
+
+
+
+                              -                       Administrador. uno de los gestores de contratacién tendra ademas  perfil de
+                       administrador con acceso a servicio de analisis de procesos internos y  vision
+                        corporativa de todos los procesos, con autonomia para el control de stocks.
+
+
+            El servicio debe permitir la publicacién de ofertas por parte de los usuarios, de un total de 50
+         publicaciones de ofertas activas y simultaneas. Disponer de un espacio para mantener 50
+          ofertas archivadas, las cuales no estén publicadas en tiempo presente.
+
+                           b.  Dispondra  de  herramientas  de  filtrado  de CV  mediante  preguntas   filtro
+                        (cerradas y abiertas), navegadores, palabras clave, aplicacion de busquedas,
+                          posibilidad de guardar las busquedas y repositorio de CV interesantes.
+                            c.  Permitira  la publicacion de ofertas con  perfil oculto hasta un maximo de 30
+                         ofertas anuales.
+=== PÁGINA 4 ===
+# ASEPEYO
+
+
+                                                                                                  Expte.: CP00155/2026
+                 Servicio de publicacién de ofertas de trabajo y busqueda en base de datos de candidatos a través de portal de
+                                         empleo para ASEPEYO, Mutua colaboradora con la Seguridad Social n°151.
+
+
+                         Permitira aumentar la visibilidad de las ofertas mediante sistema de subida a
+                       primeras posiciones, evitando  la nueva publicacién de las mismas, hasta un
+                   maximo de 600 ofertas anuales.
+                         Visualizacién,  criba e impresién de  los datos curriculares de  los candidatos
+                           inscritos a las ofertas.
+                    'Debera permitir afadir etiquetas                                                         notas privadas en  las candidaturas                                                      o                                                                                            para
+                              facilitar el trabajo en equipo.
+                      Herramientas de gestién de  la cuenta de usuario,  perfil, informes basicos de
+                          efectividad, sistema de subcarpetas por estado de CV.
+                       Logotipo interior de ASEPEYO con una frecuencia de visualizacion media en
+                           las paginas de busqueda, para captar la atencién de usuarios interesados.
+                   Zona de presentaci6n de empresa dentro de  la web del  portal de empleo,
+                       accesible a través del nombre y/o logotipo de ASEPEYO, donde insertar los
+                      'contenidos  relevantes y  material  audiovisual  para  atraer a  los candidatos
+                        potenciales. Debe permitir adaptar  el look & feel segUn  las necesidades del
+                              perfil corporativo, como minimo con el logo de ASEPEYO, imagen de cabecera,
+                       descripcién de la empresa, video corporativo, imagen corporativa y ofertas de
+                     empleo.
+                     La plataforma debe disponer obligatoriamente de un sistema de preguntas de
+                            filtrado (abiertas y cerradas) integradas en  el proceso de inscripcién para  la
+                     adecuacion automatica de los candidatos al perfil solicitado
+                            EI servicio debe incluir herramientas para la denuncia y respuesta de resefias
+                     dejadas por los candidatos sobre la empresa, garantizando la gestién activa del
+                    Employer Branding.
+                  Un  perfil de empresa a través  del  cual  publicar ofertas de empleo con  ei
+                   nombre de empresa ASEPEYO.
+                                                                                                              .  El acceso en modo consulta debe garantizar que  los              hayan
+                       tenido una conexi6n activa en los Ultimos 3 afos:          profesionales
+                   Acceso en modo  consulta completa  (datos de  contacto) a 300 consultas
+                     anuales a datos de usuarios dados de alta en  la base de datos del Portal de
+                     empleo.  Dicha  consulta  ha  de  permitir   filtrar  los  datos  por  fecha  de
+                        actualizacion de curriculum y cualquier otra posibilidad de filtrado que facilite la
+                      deteccion de candidatos potenciales.   Y ademas deberia permitir el envio de
+                         solicitudes de contacto a dichos usuarios.
+                      Informes                            de reporte de actividad   a demandadeASEPEYO sin coste adicional.
+
+                       2..  Servicios de comunicaciones electrénicas:
+
+                         a. App empresa, accesible desde los soportes moviles mas          con sistema
+                                                                                   utilizados
+                     Android 0 IOS con disefio responsive, en espafiol.
+                         b. App candidatos,  accesible desde  los soportes moviles mas  utilizados con
+                     sistema Android 0 IOS con disefio responsive, en espariol.
+                     Funcionalidades de la app candidatos: busqueda de ofertas de empleo filtrando
+                      por poblacion, edad, estudios, experiencia, y fecha de inscripcion a  las ofertas.
+                     La plataforma de empleo adjudicataria debera permitir realizar un seguimiento
+                    de cada candidatura presentada, concretamente debera poder gestionar los
+                    procesos de seleccién desde el inicio de publicacién de la oferta de empleo,
+                   cambio en los estados de los candidatosy  cierre de la oferta. La gestion de los
+                      curriculums ha de permitir clasificar las candidaturas en diferentes estados:
+=== PÁGINA 5 ===
+= ASEPEYO
+
+
+
+                                                                                                 Expte.: CP00155/2026
+                Servicio de publicacion de ofertas de trabajo y busqueda en base de datos de candidatos a través de portal de
+                                         empleo para ASEPEYO, Mutua colaboradora con la                                                                                           Seguridad Social n°151.
+
+                       "Descartado", "En proceso", o "Finalista". También debe mantener un sistema
+                   de comunicacién automatizado a los                                                           aspirantes en funcién de la evolucién en
+                              el proceso de seleccién                                                   (e-mails automaticos y notificaciones de estados a                       través de la                                    plataforma).
+                        e.  Funcionalidades de  la app empresa:  publicar ofertas, gestionar candidatos
+                           inscritos, clasificacién de CV de forma                                                                      inteligente y precisa, visualizacién  al
+                         detalle de CV recibidos, contacto con los candidatos.
+                                   f.  Recomendaciones de ofertas de empleo a candidatos.
+                       g.  Via de comunicacién para la resolucién de dudas de los candidatos.
+                        h.  Newsletter mensual para la empresa, via mail, con consejos para encontrar los
+                    mejores profesionales, informacién del mercado laboral, etc.
+                                             i.  Avisos  de  novedades  y  promociones.  Deberan  incorporar  mecanismos
+                    mediante  los cuales  los candidatos puedan  excluirse de  los          de
+                   comunicaciones electrénicas de forma sencilla y gratuita.           servicios
+                                    j.  Las posibles y sucesivas actualizaciones del software de reclutamiento las                     efectuara la
+                            empresa adjudicataria sin ningun coste para ASEPEYO.
+
+             3.  Servicio de alertas:
+
+                      a.                    Envios de                               avisos                                 de                                    nuevos                                         Cvs                                                             inscritos a ofertas de                                                                     empleo. Los Cvs que se                                 a                  hayan                                             las                                 inscrito                                               ofertas                                            de                                               empleo  publicadas  por ASEPEYO en  la
+                    plataforma del proveedor, seran  visibles a través  del menu                                                                                   privado de  la                 empresa ASEPEYO.
+
+            4.  Otras funcionalidades:
+
+                     a.  Actualizaci6n de  la zona de
+                                                 presentacién de empresa en su configuracién                    general que permita un ajuste a  los nuevos formatos de                                                                                  presentacion.  El
+                     adjudicatario propondra  Ja nueva imagen de dicha zona en funcidn de las                 novedades                                existentes en                                                           el mercado                                                                            al margen de que ASEPEYO pueda                        solicitar                                    la actualizacion                                     de los                                                  contenidos.
+                     b.  Analisis estadistico de las ofertas (interés generado, capacidad de atracci6n,
+                 volumen de candidatos atraidos, etc.) con una periodicidad maxima trimestral y                 minima mensual.
+
+           5.  Tratamiento de datos de caracter confidencial:
+
+              El tratamiento                       de                                de usuarios                              datos                                                       estara,                                                                   dentro                                                                                 del                                                     siempre                                                                   marco                                                                                   normativo            establecido                        habra                        y                                                               la                            de garantizar                                                      de                                                                              los                                                                     datos                                                  incorporacién                                                                            de los                                                                          personales            usuarios                   a un                           fichero                                          ante                                                               la                                  registrado                                               agencia                                                            espafiola                                                                      de datos.                                                           de proteccién
+          Para  que   la  informaci6én  sea                                              segura,  tratandose  de  datos                                                                              personales,  sera            imprescindible contar con un sistema de                                               navegacién                                                     que                                                           ayude                                                                        a prevenir el                                                                                        phishing            (fraude                     electrénico)                                                                la                                y que garantice                                                     confidencialidad                                                           de                                                                                               la informacion                                                                                                         facilitada,            tanto                por                     parte de ASEPEYO                               como por                                                    parte                                               de los candidatos.
+=== PÁGINA 6 ===
+@ ASEPEYO
+                                                                                                Expte.: CP00155/2026
+                                                                                                       de                                                                                                de portal                                                                                                  a través                                                                                datos de candidatos                                                                 base de                                                    busqueda en                                                         y                                            de trabajo                                                                                                                      n°151.                                                                                                                   Social                 Servicio de publicacién de ofertas                                                                                   con la Seguridad                                                                             colaboradora                                                               Mutua                                             ASEPEYO,                                                     para                                         empleo
+
+
+
+
+
+                             solicitado          2.2 Ajuste al perfil
+                                                                                      en                                                                                                tanto                                                                                                al  perfil solicitado                                                    no                                                              ajustados                                     candidatos                                                  aquellos                        como                                                                                                                       incluir        No se contemplaran                                                                             habra de                                                                              lo                                                                que,  la plataforma                                                       por                                         académico,                 como en                               expediente          experiencia                                                                    la oferta.                                                    a        mecanismos que permitan la adecuaci6n
+
+           2.3 Informes y estadisticas
+                                        realizara cuantos informes o estadisticas sean necesarias para la                         adjudicataria         _La                                                                              de nuevos            empresa                                                                                                        la inclusion                                                              estara abierta a                                                   seleccién                                                            y                          de los procesos de                    valoracién           correcta                                                                                   que                                                                                            los obstaculos                                                                   de                                                                    vision                                                 una                                              obtener                   de filtrado que permitan                    completa          parametros
+
+
+                                                            .           dificultan la contratacion de personal.
+
+                              realizara el servicio             2.4. Personal que
+                                                                                  que                                                                                         interlocutor                                                                    un                                                                                               valido                                                  de ASEPEYO                                                                a                                                 disposicién                                  pondra a          La empresa adjudicataria                                                                              reuniones                                                                             que sean                                                                                        las                                                                  en                                                                        anual,                                                  del                                                  plan de formacion                        en la elaboracién                    participar                                                                                         consulta                                                                                  que         pueda                                                                                 cualquier                                                                responder                                                 contrato                                                del                                                   y en general,                                                                                       de                   a lo largo de la vigencia                                                                                                 parte          menester                                                                                          surgir por                                                               puedan                                         o                                                        los servicios                                                                postventa,                                       del  portal                   funcionamiento          sobre  el
+        ASEPEYO.
+                                                                                       una                                                                     maximo en                                                             como                                                                             sustituida                                                               ser                                                    debera                                                    ésta                             de esta                                          persona,                       ausencia                  de                                                                                                                                    al              caso                                                                                      con         En                                                                                                                                                                        a ASEPEYO                                                                comunicara                                                              se                                                     cambio                                                                                                                                                            y este                                        del mismo                                                                 perfil                     un                            profesional         semana                   por
+         menos una semana de antelacidn.
+                                también debera disponer de un servicio de:         Ademas el adjudicatario
+               e           telefénico y de correo electrénico                Soporte                                                                     blogs y chat.                                                             webinars,..)                                                    videos,                                             guias,                           online               e                               (manuales,               Ayuda                                              como interlocutor                                                                                     del personal de recursos                                                   actue                                         que                                                  al cliente,                       de atencion               e                 Equipo
+               humanos de ASEPEYO.                                               o  virtual a solicitud de  la direccién de recursos                e  Sesiones de formacion presencial
+               humanos para el personal de recursos. humanos usuario de la plataforma.
+
+
+           3..Medios técnicos y materiales
+                                                                                                                          la correcta                                                                        necesarios                                                                                  para                                                medios                                                                y equipos                                           todos  los                          debera                                      aportar                                                                                  de los              El adjudicatario                                                                                                   la correcta                                                                           lo necesario                                                                   para                                               con                                Debera                                             cumplir                                                                                      ejecucién                         del servicio.             prestacion
+              trabajos.
+                                                                                                                 insertar,                                                                                     !os usuarios                                                                          puedan                                                         donde                                                de                                          una web                                                   empleo                                       de                          debera                                  disponer                                                                                          a las                                                                                                         relativa              El adjudicatario                                                                              necesaria                                                    o                                                                            otra gestion                                                 consultar                                                            cualquier                                         modificar,                                   cerrar,                          borrar,                                                                           de              gestionar,                                                                    ASEPEYO,                                                                                     parte                                                                             por                                                                                     la visualizacion                                    Asi como también, permitir              ofertas que se publiquen.
+           de los perfiles de los candidatos que se incluyan en dichas ofertas.
+=== PÁGINA 7 ===
+== ASEPEYO
+
+
+
+                                                                                               Expte.:                                                                                CP00155/2026                Servicio de                           publicacién de ofertas                                            de trabajo                                                           y                                                               base                                                   busqueda en                                                                      de datos de candidatos                                                                                                 a través                                                                                                         de                                                                                                 de portal                                         empleo                                                    para                                                              Mutua                                            ASEPEYO,                                                                            colaboradora                                                                                con la                                                                                                                 Social                                                                                                                      n°151.                                                                                           Seguridad
+
+        La web seleccionada debera contar con una                                                       aplicacién para moviles con las funcionalidades        propias del portal de empleo y
+       IOS                                           disefio responsive que permite el uso en dispositivos Android o              (Apple).
+
+
+       La web               aportada por la empresa                                           adjudicataria debera disponer de un                                                                    minimo de:
+               e
+             Media mensual minima de 14 millones de visitas                                                        en 2025 para la              Androidt+iOs                                                                    app candidato en
+              e
+                 El portal de empleo debe contar con un minimo.de 5                                                               de visitas mensuales en              2025.                                                                     millones
+              e                      de                          un              Disposicién                            minimo                                   de                                       2 millones                                              de                                                         usuarios                                                                                                al                                                                      activos                                                        mes            de                                                                         a través del portal                        minimo                empleo, y                                                  1 millén                                     de                                             usuarios                                                          activos                                                        a través               e                                                              de                                                                                                la                                                                app Androidt+iOs.                      de                          un              Disposicién                            minimo                                                    ofertas                                    500.000                                                de                                                  empleo         en el                                                                                             portal de            en el afio 2025.                                                               publicado              e                                                                    empleo
+              Disposicién de un minimo de 1.200.000
+             2025.                                                        contratos de trabajo efectivos cerrados en
+              e   El                   portal de empleo debe contar con una                                                           categoria                                                                   vacantes                                                                 para                                                                      de                                                                                   de             sanidad                                                                           empleo                     y salud,                                                    minimo de                                                                 30.000                          en la que hayan registrado un                                                                                   ofertas                                                                       de                  lo                                                                                           a                                                                           empleo                largo de                       2025.
+
+      La empresa                             debera                    adjudicataria                                          acreditar                                            mediante                                                  una declaracién       otra                                                                           o                                                                     responsable         documentacién                                                                                            cualquier                                        la                         web                     que                                       de                                                               la                                   dispone                                                         minima                                                    capacitacién                                                                                    solicitada.                                                         Y en      Caso,                        de                                                                                           cualquier                               esta                la no aportacién                                                 sera                                documentacion                                                     motivo                                                      de                                                                       exclusion.
+       4.- Contenido de la oferta
+
+     Las         empresas  licitantes  deberan
+     documentacion:                                         presentar en   la  oferta,  como  minimo,  la  siguiente
+
+             1.          Anexo V
+                     (modelo de  oferta econédmica y demas  criterios sometidos a           debidamente                        cumplimentado.                                                       fdérmula)
+           2.          Se                      toda               aportara                           documentacién                                                   acredite                                      que                                                 que la web              solicitada                   en                                                                 dispone de la capacitacion                               el apartado                                         de                                              3. del pliego                                                                        técnicas.                                                    prescripciones
+
+    La no
+           presentacién de la documentacisn solicitada sera motivo de exclusién de esta licitacion.
+
+
+    En Barcelona, 2 de. octubre 2026
+
+
+
+
+    Direcci6n de Contrataci6n ASEPEYO

@@ -1,0 +1,242 @@
+[
+ {
+  "clave": "1044|CONMIX-0310/2026|Ajuntament de Reus",
+  "titulo_corto": "Digitalización de archivo de RRHH con IA y chatbot con IA generativa",
+  "que_piden": {
+   "texto": "Sistema en la nube que digitalice y clasifique automáticamente, con IA, el archivo en papel de Recursos Humanos. Incluye un asistente virtual web (chatbot con IA generativa) integrado en la intranet municipal, para consultas sobre normativa, instrucciones y convenio. Entrega en 6 meses y, después, 1 año de soporte, mantenimiento y servicio en la nube. La digitalización en sí la hace el personal de RRHH.",
+   "fuente": "PPT p. 4 (apdos. 1-3); PCAP p. 9 (apdo. D)"
+  },
+  "cuanto_pagan": {
+   "sin_iva": {"texto": "28.181,76 €", "fuente": "PCAP p. 5 (apdo. B2); feed"},
+   "con_iva": {"texto": "34.099,93 €", "fuente": "PCAP p. 5 (apdo. B3)"},
+   "valor_estimado": {"texto": "33.818,11 € (incluye un 20 % de posibles modificaciones)", "fuente": "PCAP p. 5 (apdo. B2)"},
+   "duracion": {"texto": "1 año y 6 meses desde el día siguiente a la formalización: 6 meses de suministro y 1 año de soporte", "fuente": "PCAP p. 9 (apdo. D)"},
+   "prorrogas": {"texto": "No consta en los pliegos. La cláusula general dice que se podrá prorrogar según el apartado D, pero ese apartado no fija ninguna prórroga, y el valor estimado tampoco la incluye", "fuente": "PCAP p. 21, p. 9 (apdo. D) y p. 5 (apdo. B2)"},
+   "forma_pago": {"texto": "La implantación de cada sistema se factura tras su acta de recepción conforme. El soporte y mantenimiento en la nube se factura trimestralmente, a servicio prestado. Pago contra factura electrónica, en los plazos del art. 198 LCSP", "fuente": "PPT p. 35 (apdo. 18); PCAP p. 9 y p. 40 (cláusula 27.2)"}
+  },
+  "baremo": [
+   {"criterio": "Precio del sistema de digitalización y clasificación (máx. 18.798,50 € sin IVA)", "puntos": 67, "como_se_calcula": "Pi = Pmax × (IMax − Ov) / (IMax − Om). Pmax: puntuación máxima; IMax: importe máximo; Ov: oferta que se valora; Om: oferta más baja (todo sin IVA). Se redondea a 2 decimales", "fuente": "PCAP p. 13 (apdo. H)"},
+   {"criterio": "Precio del asistente virtual o chatbot (máx. 3.759,70 € sin IVA)", "puntos": 13, "como_se_calcula": "La misma fórmula", "fuente": "PCAP p. 13 (apdo. H)"},
+   {"criterio": "Precio del soporte, mantenimiento y nube (máx. 5.623,56 € sin IVA)", "puntos": 20, "como_se_calcula": "La misma fórmula", "fuente": "PCAP p. 13 (apdo. H)"}
+  ],
+  "baja_temeraria": {"texto": "Se mira el precio global (suma de todos los precios). Con 1 licitador: más de 25 unidades porcentuales por debajo del presupuesto base. Con 2: más de 20 unidades por debajo de la otra oferta. Con 3: más de 10 unidades por debajo de la media, sin contar la oferta más alta si supera esa media en más de 10 unidades. Con 4 o más: más de 10 unidades por debajo de la media; si hay ofertas que la superan en más de 10 unidades, se calcula otra media sin ellas, y si quedan menos de 3, se calcula con las 3 más bajas.", "fuente": "PCAP p. 15 (apdo. I)"},
+  "cierre": {
+   "fecha_hora": {"texto": "09/12/2026, 23:59", "fuente": "Feed 1044. El PCAP p. 18 (apdo. U) fija 10 días hábiles desde el día siguiente a la publicación, sin indicar hora"},
+   "medio": {"texto": "Electrónica, con la herramienta «presentació telemàtica d'ofertes» del Perfil del Contratante del Ayuntamiento de Reus", "fuente": "PCAP p. 18 (apdo. U.c) y p. 26-27 (cláusula 11.2)"}
+  },
+  "notas": ["El PCAP habla de «un único criterio de adjudicación» (p. 9, apdo. F), pero el apartado H reparte los 100 puntos entre tres precios."]
+ },
+ {
+  "clave": "1044|006_26001719|Institut de Cultura de Barcelona",
+  "titulo_corto": "Oficina técnica de proyectos web y soluciones digitales",
+  "que_piden": {
+   "texto": "Oficina técnica para planificar, coordinar y seguir los proyectos web del ICUB, incluido el del Festival Grec. También ayuda a definir soluciones tecnológicas desde la ingeniería, hace informes de seguimiento y da apoyo en el control del contrato de mantenimiento web. No es la empresa que desarrolla las webs. Equipo previsto: un ingeniero sénior y uno júnior.",
+   "fuente": "PPT p. 1 (apdo. 1) y p. 3-4 (apdos. 3.1-3.2); PCAP p. 6"
+  },
+  "cuanto_pagan": {
+   "sin_iva": {"texto": "57.953,80 € por 1 año, con precios unitarios máximos: sénior/coordinador 66,44 €/h (545 h/año) y júnior 27,18 €/h (800 h/año). Es un presupuesto máximo y no hay obligación de agotarlo", "fuente": "PCAP p. 4-5 (cláusulas 2.1.1-2.1.3)"},
+   "con_iva": {"texto": "70.124,10 €", "fuente": "PCAP p. 4 (cláusula 2.1.1)"},
+   "valor_estimado": {"texto": "278.178,24 €: 1 año, 3 años de prórroga y un 20 % de modificaciones. SUPERA los 70.000 €", "fuente": "PCAP p. 6 (cláusula 2.2)"},
+   "duracion": {"texto": "1 año desde el 01/01/2027, o desde la fecha del acta de inicio si es posterior", "fuente": "PCAP p. 7 (cláusula 3.1)"},
+   "prorrogas": {"texto": "Hasta 3 años más, obligatorias para la empresa si se avisa al menos 2 meses antes. Aparte, hasta 9 meses si no se ha formalizado el contrato siguiente, en los supuestos de la cláusula 3.3", "fuente": "PCAP p. 7 (cláusulas 3.1-3.3)"},
+   "forma_pago": {"texto": "Factura electrónica de lo ejecutado en el periodo de un mes. El ICUB la revisa en un máximo de 10 días naturales", "fuente": "PCAP p. 28 (cláusula 17.4)"}
+  },
+  "baremo": [
+   {"criterio": "B1. Metodología y organización del servicio (juicio de valor)", "puntos": 15, "como_se_calcula": "Metodología (6), organización y tareas (5) y adaptación al ICUB (4). Escala: excelente 100 %, muy buena 80 %, buena 60 %, aceptable 40 %, insuficiente 0 %", "fuente": "PCAP p. 18-19 (10.3 y 10.3.1)"},
+   {"criterio": "B2. Coordinación y gobernanza (juicio de valor)", "puntos": 15, "como_se_calcula": "Gobernanza y decisiones (5), coordinación entre agentes (5) y gestión de dependencias (5). La misma escala", "fuente": "PCAP p. 18-20 (10.3 y 10.3.2)"},
+   {"criterio": "B3. Definición de soluciones digitales (juicio de valor)", "puntos": 15, "como_se_calcula": "Análisis de necesidades (5), criterios técnicos y calidad (6) e integración en el ecosistema tecnológico (4). La misma escala", "fuente": "PCAP p. 18 y 20 (10.3 y 10.3.3)"},
+   {"criterio": "C1. Oferta económica", "puntos": 25, "como_se_calcula": "Por cada precio unitario: [(precio unitario máx. − precio unitario ofertado) / (precio unitario máx. − mejor precio unitario ofertado)] × puntos máx. Sénior/coordinador: 15 puntos; júnior: 10 puntos", "fuente": "PCAP p. 21 (10.4.1); fórmula leída en la imagen"},
+   {"criterio": "C2. Mejora del seguimiento de los proyectos", "puntos": 10, "como_se_calcula": "Sistema avanzado de indicadores: 5. Seguimiento y actualización automatizados: 5", "fuente": "PCAP p. 21 (10.4.2)"},
+   {"criterio": "C3. Periodicidad y detalle de los informes", "puntos": 10, "como_se_calcula": "Informe adicional quincenal: 3, o semanal: 5. Informes ejecutivos con riesgos, desviaciones y medidas correctoras: 5", "fuente": "PCAP p. 22 (10.4.3)"},
+   {"criterio": "C4. Gestión de riesgos e incidencias", "puntos": 10, "como_se_calcula": "Clasificación y priorización: 3. Procedimientos documentados de respuesta y escalado: 3. Registro y trazabilidad integrados: 4", "fuente": "PCAP p. 22 (10.4.4)"}
+  ],
+  "baja_temeraria": {"texto": "Se presumen anormales las ofertas con un diferencial del 10 % por debajo de la media aritmética de las presentadas. Con un único licitador, las que bajen más del 20 % respecto al presupuesto neto de licitación.", "fuente": "PCAP p. 23 (cláusula 10.6)"},
+  "cierre": {
+   "fecha_hora": {"texto": "28/12/2026, 12:00", "fuente": "Feed 1044. El PCAP p. 14 (cláusula 9.7) confirma las 12:00. Si el DOUE y el perfil no coinciden, manda el DOUE (cláusula 9.3)"},
+   "medio": {"texto": "Solo en el Portal de contratación electrónica del Ayuntamiento de Barcelona: https://seuelectronica.ajuntament.barcelona.cat/licitacioelectronica", "fuente": "PCAP p. 14 (cláusula 9.8)"}
+  },
+  "notas": ["No se ha contrastado la fecha de cierre con el anuncio del DOUE, que es el que prevalece."]
+ },
+ {
+  "clave": "643|2026-065|Gerencia Calviá 2000",
+  "titulo_corto": "A3INNUVA en SaaS (RRHH y nóminas): implantación, migración y mantenimiento",
+  "que_piden": {
+   "texto": "Implantar A3INNUVA Laboral-Nóminas en SaaS para hasta 800 trabajadores y 8 usuarios concurrentes, con los módulos de formación y WebServices. Incluye análisis funcional, configuración, migración desde A3EQUIPO, formación, soporte y mantenimiento. La migración y puesta en marcha deben hacerse en 30 días naturales como máximo. Se exige ser Partner Gold de Wolters Kluwer para A3INNUVA.",
+   "fuente": "PPT p. 1-2 (apdos. 1-4) y p. 5 (apdo. 7); PCAP p. 6 (F.5)"
+  },
+  "cuanto_pagan": {
+   "sin_iva": {"texto": "60.450,00 € (2027: 22.150 €; 2028: 19.150 €; 2029: 19.150 €)", "fuente": "PCAP p. 2 (A.2) y p. 3 (B.1)"},
+   "con_iva": {"texto": "73.144,50 €", "fuente": "PCAP p. 2 (A.2)"},
+   "valor_estimado": {"texto": "60.450,00 €", "fuente": "PCAP p. 3 (A.5)"},
+   "duracion": {"texto": "3 años desde la formalización", "fuente": "PCAP p. 3 (apdo. D)"},
+   "prorrogas": {"texto": "No se admiten", "fuente": "PCAP p. 4 (apdo. D)"},
+   "forma_pago": {"texto": "Factura mensual. La conformidad se aprueba o rechaza en un máximo de 30 días desde la entrega efectiva, y se paga en un máximo de 30 días desde esa aprobación", "fuente": "PCAP p. 8 (apdo. O)"}
+  },
+  "baremo": [
+   {"criterio": "Valoración económica", "puntos": 80, "como_se_calcula": "(OfM / OfP) × PUN. OfM: importe de la oferta menor válida; OfP: importe de la oferta del licitante; PUN: puntos del criterio precio", "fuente": "PCAP p. 12 (B.1)"},
+   {"criterio": "2.1 Conocimiento funcional de la aplicación (juicio de valor, en demostración práctica)", "puntos": 4, "como_se_calcula": "Excelente 4; buena 3; suficiente 2; insuficiente 1; no realizada o inadecuada 0", "fuente": "PCAP p. 12-13"},
+   {"criterio": "2.2 Diagnóstico y resolución de incidencias (juicio de valor)", "puntos": 5, "como_se_calcula": "Se valora el método: origen, comprobaciones, consecuencias, solución y verificación. Escala por niveles: No consta en los pliegos", "fuente": "PCAP p. 13"},
+   {"criterio": "2.3 Normativa laboral, fiscal y de Seguridad Social (juicio de valor)", "puntos": 3, "como_se_calcula": "Excelente 3; buena 2,25; suficiente 1,5; insuficiente 0,75; no realizada o inadecuada 0", "fuente": "PCAP p. 13"},
+   {"criterio": "2.4 Organización del soporte, priorización y escalado (juicio de valor)", "puntos": 5, "como_se_calcula": "Se valora la gestión de una incidencia, del registro al cierre, sobre todo si compromete nóminas u obligaciones legales. Escala por niveles: No consta en los pliegos", "fuente": "PCAP p. 13-14"},
+   {"criterio": "2.5 Comunicación y atención al usuario (juicio de valor)", "puntos": 3, "como_se_calcula": "Excelente 3; buena 2,25; suficiente 1,5; insuficiente 0,75; no realizada o inadecuada 0", "fuente": "PCAP p. 14"}
+  ],
+  "baja_temeraria": {"texto": "Apartado K, «Parámetros objetivos para identificar ofertas anormalmente bajas (art. 149 LCSP)»: «Los indicados reglamentariamente». El pliego no añade ningún porcentaje ni cita otro artículo.", "fuente": "PCAP p. 7 (apdo. K)"},
+  "cierre": {
+   "fecha_hora": {"texto": "09/12/2026, 23:59", "fuente": "Feed 643. El PCAP p. 6-7 (apdo. I) fija 15 días naturales desde el día siguiente a la publicación, hasta las 23:59"},
+   "medio": {"texto": "Licitación electrónica, con la «herramienta de presentación electrónica de ofertas». El apartado I no nombra la plataforma; el plazo para pedir información sí remite a la Plataforma de Contratación del Sector Público", "fuente": "PCAP p. 6-7 (apdo. I) y p. 15 (apdo. C)"}
+  },
+  "notas": ["El PCAP remite a unas cláusulas generales publicadas aparte en el perfil del contratante (p. 16). No están entre los documentos del feed y no se han consultado."]
+ },
+ {
+  "clave": "1044|8004330008-2026-0011604|Diputació de Tarragona",
+  "titulo_corto": "Plataforma de tiques GLPI en SaaS",
+  "que_piden": {
+   "texto": "Plataforma de tiques GLPI en SaaS para la Diputación y los consejos comarcales, con un máximo de 50 usuarios técnicos. Incluye licencias, alojamiento en la nube privada de la adjudicataria (dentro del EEE) y mantenimiento avanzado, también de plugins e integraciones. Se exige una disponibilidad mensual mínima del 99,00 %, y acceso a los datos por base de datos o API REST. Las integraciones y módulos de IA adicionales puntúan como mejora.",
+   "fuente": "PPT p. 3 (apdo. 1), p. 6 (apdos. 1.2-1.3) y p. 8; PCAP p. 42-43"
+  },
+  "cuanto_pagan": {
+   "sin_iva": {"texto": "57.600,00 €", "fuente": "PCAP p. 3 (apdo. E)"},
+   "con_iva": {"texto": "69.696,00 €", "fuente": "PCAP p. 3 (apdo. E)"},
+   "valor_estimado": {"texto": "59.904,00 € (incluye un 4 % de modificaciones previstas)", "fuente": "PCAP p. 3 (apdo. F)"},
+   "duracion": {"texto": "4 años. Inicio previsto el 01/01/2027, o en la formalización si es posterior", "fuente": "PCAP p. 4 (apdos. K y L)"},
+   "prorrogas": {"texto": "No", "fuente": "PCAP p. 4 (apdo. L)"},
+   "forma_pago": {"texto": "Pagos anuales al inicio de la suscripción (2027, 2028, 2029 y 2030), una vez activada y comprobada por los técnicos de la Diputación. Factura electrónica en formato Facturae", "fuente": "PCAP p. 5-6 (apdo. X)"}
+  },
+  "baremo": [
+   {"criterio": "1. Oferta económica", "puntos": 20, "como_se_calcula": "Pv = [1 − ((Ov − Om) / IL) × (1 / VP)] × P, con VP = 1 e IL = 57.600 €, sin IVA. La mayor baja obtiene 20 puntos. El anexo no define Ov, Om ni P", "fuente": "PCAP p. 41 (Anexo XII); fórmula leída en la imagen"},
+   {"criterio": "2.1 Disponibilidad de la plataforma", "puntos": 10, "como_se_calcula": "Según documento oficial del proveedor de nube: 99,01-99,49 %: 2; 99,50-99,74 %: 5; 99,75 % o más: 10", "fuente": "PCAP p. 41"},
+   {"criterio": "2.2 Mejoras de mantenimiento", "puntos": 15, "como_se_calcula": "Tres apartados de hasta 5 puntos: horario, paradas programadas y copias de seguridad. En cada uno, opción A: 2; B: 3,5; C: 5 (no acumulables)", "fuente": "PCAP p. 41-42"},
+   {"criterio": "2.3 Plugins adicionales", "puntos": 30, "como_se_calcula": "Conexión remota integrada: 10. Clasificación y enrutamiento de tiques con IA: 10. Chatbot con IA generativa o modelos de lenguaje: 5. Mantenimiento predictivo: 5", "fuente": "PCAP p. 42-43"},
+   {"criterio": "2.4 Explotación de datos e integración", "puntos": 15, "como_se_calcula": "Explotación de datos y analítica integrada: 10 (los requisitos para obtenerlos: No consta en los pliegos). Integración con SITMUN por API u otro mecanismo: 5", "fuente": "PCAP p. 43"},
+   {"criterio": "2.5 Integración y accesibilidad en móviles", "puntos": 10, "como_se_calcula": "Notificaciones en tiempo real: 7. Gestión documental en el móvil: 3", "fuente": "PCAP p. 43"}
+  ],
+  "baja_temeraria": {"texto": "Con 1 licitador, deben darse las dos condiciones: oferta económica un 25 % más baja que el presupuesto, y una puntuación en los demás criterios superior al 80 % de la puntuación total. Con 2: puntuación total más de un 20 % superior a la más baja. Con 3 o más: puntuación más de un 10 % superior a la media; si hay puntuaciones por debajo del 90 % de la media, se excluyen y se compara con la media de las restantes.", "fuente": "PCAP p. 43-44 (Anexo XII)"},
+  "cierre": {
+   "fecha_hora": {"texto": "02/12/2026, 14:00", "fuente": "Feed 1044. El PCAP p. 13 (cláusula 2.2.1) remite la fecha y la hora al anuncio"},
+   "medio": {"texto": "Sobre electrónico en la Plataforma de contratación de la Diputación: https://pdc.diputaciodetarragona.cat/ (exige alta previa en su registro de licitadores)", "fuente": "PCAP p. 13 (cláusula 2.2.1)"}
+  },
+  "notas": ["Caso frontera: es software como servicio, no un desarrollo a medida."]
+ },
+ {
+  "clave": "643|2026000129/SERV/HAC|Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos",
+  "titulo_corto": "Mantenimiento de software: firma biométrica (VIDsigner) y control de presencia (Evalos 8)",
+  "que_piden": {
+   "texto": "Mantenimiento correctivo, preventivo y adaptativo, nuevas versiones y soporte de dos sistemas. Lote 1: firma biométrica VIDsigner. Lote 2: control de presencia Evalos 8, con el portal del empleado, el módulo de servicios web y los componentes de integración. El lote 2 incluye 50 horas anuales para parametrizaciones, informes, migraciones e integraciones.",
+   "fuente": "PPT p. 5 (apdo. 2) y p. 9 (apdos. 5.1-5.3); PCAP p. 3"
+  },
+  "cuanto_pagan": {
+   "sin_iva": {"texto": "25.200,00 € por 3 años. Lote 1: 3.975 €/año (11.925 €). Lote 2: 4.425 €/año (13.275 €)", "fuente": "PCAP p. 4 (cláusula 3); totales por lote: feed"},
+   "con_iva": {"texto": "30.492,00 € (lote 1: 14.429,25 €; lote 2: 16.062,75 €)", "fuente": "PCAP p. 4 (cláusula 3, tablas)"},
+   "valor_estimado": {"texto": "42.000,00 €, con 2 años de prórroga", "fuente": "PCAP p. 4 (cláusula 3.B)"},
+   "duracion": {"texto": "3 años desde la fecha que fije la adjudicación", "fuente": "PCAP p. 5 (cláusula 5)"},
+   "prorrogas": {"texto": "Anuales, hasta un máximo de 2 años, en ambos lotes", "fuente": "PCAP p. 5 (cláusula 5)"},
+   "forma_pago": {"texto": "Abonos mensuales según lo realizado, previa factura conformada", "fuente": "PCAP p. 15 (cláusula 20)"}
+  },
+  "baremo": [
+   {"criterio": "Proposición económica (único criterio, en ambos lotes y según el precio por anualidad)", "puntos": 100, "como_se_calcula": "Literal: Pi = Pmax (Ofx/Ofi). Pmax: 100 puntos; Ofx: «mayor porcentaje de baja que no incurra en temeridad»; Ofi: «porcentaje de baja de la oferta a valorar»", "fuente": "PCAP p. 8 (cláusula 11)"}
+  ],
+  "baja_temeraria": {"texto": "El pliego solo remite a la norma: «se aplicarán los criterios objetivos del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas», con el procedimiento del art. 149.4 LCSP.", "fuente": "PCAP p. 9 (cláusula 11)"},
+  "cierre": {
+   "fecha_hora": {"texto": "10/12/2026, 23:59", "fuente": "Feed 643. El PCAP p. 9 (cláusula 12) fija las 23:59 del décimo día hábil desde el siguiente a la publicación"},
+   "medio": {"texto": "Electrónica, solo por la Plataforma de Contratación del Sector Público (PLACSP), con su herramienta de preparación y presentación de ofertas", "fuente": "PCAP p. 9 (cláusula 12)"}
+  },
+  "notas": [
+   "La fórmula, aplicada tal como está escrita, da más puntos a la oferta con menos baja y puede pasar de 100. Parece una errata (cociente invertido), pero no se ha corregido: conviene preguntar al órgano.",
+   "El texto de la cláusula 3 dice «30.942,00 Euros (IVA incluido)», mientras que las tablas de la misma página y el feed dan 30.492,00 €, que es lo que sale de sumar 25.200 € y 5.292 €.",
+   "Caso frontera: es mantenimiento de software existente."
+  ]
+ },
+ {
+  "clave": "643|310/26|Junta de Gobierno del Ayuntamiento de Santander",
+  "titulo_corto": "Licencias DocuWare y bolsa de 50 horas técnicas",
+  "que_piden": {
+   "texto": "Licencias, suscripciones y actualizaciones para mantener el gestor documental DocuWare, que seguirá instalado en los servidores propios (sin pasar a cloud ni SaaS). Como prestación accesoria, unas 50 horas de consultoría para actualizar, adaptar o migrar técnicamente la plataforma.",
+   "fuente": "PPT p. 1 (apdos. 1-3)"
+  },
+  "cuanto_pagan": {
+   "sin_iva": {"texto": "23.170,00 € (licencias: 5.600 € en 2027, 5.720 € en 2028 y 5.850 € en 2029; bolsa de 50 h: 6.000 €)", "fuente": "Cuadro de características p. 4 (apdo. 5)"},
+   "con_iva": {"texto": "28.035,70 €", "fuente": "Cuadro de características p. 4 (apdo. 5)"},
+   "valor_estimado": {"texto": "23.170,00 €", "fuente": "Cuadro de características p. 4 (apdo. 5)"},
+   "duracion": {"texto": "36 meses desde que el adjudicatario acepta la adjudicación. El PPT da como periodo de ejecución del 01/01/2027 al 31/12/2029", "fuente": "Cuadro p. 5 (apdo. 7); PPT p. 1"},
+   "prorrogas": {"texto": "El cuadro no prevé prórroga: «Ampliación de plazo: no procede». El PCAP solo admite prórroga si el cuadro la prevé, salvo la extraordinaria de hasta 9 meses", "fuente": "Cuadro p. 5 (apdo. 7); PCAP p. 4"},
+   "forma_pago": {"texto": "Una factura por cada año de licencia. Las horas técnicas que se usen deben quedar justificadas. Factura por FACe o por la sede electrónica, con el acuerdo o resolución que la justifique", "fuente": "Cuadro de características p. 14 (apdo. 29)"}
+  },
+  "baremo": [
+   {"criterio": "Precio", "puntos": 75, "como_se_calcula": "P = 75 × (PL − Pov) / (PL − Pob). PL: precio de licitación; Pov: precio de la oferta que se valora; Pob: precio de la oferta más baja", "fuente": "Cuadro p. 8-9 (apdo. 15); leído en la imagen"},
+   {"criterio": "Experiencia en DocuWare: años como partner", "puntos": 10, "como_se_calcula": "Más de 5 años: 2; más de 10: 5; más de 15: 8; más de 20: 10", "fuente": "Cuadro p. 9; leído en la imagen"},
+   {"criterio": "Experiencia en DocuWare: entornos on premise de complejidad equivalente", "puntos": 10, "como_se_calcula": "1 o 2 entornos: 2; 3 o 4: 4; 6 o 7: 8; 8 o más: 10", "fuente": "Cuadro p. 9; leído en la imagen"},
+   {"criterio": "Experiencia en DocuWare: técnicos certificados", "puntos": 5, "como_se_calcula": "1 técnico: 1; 2: 3; 3: 4; 4 o más: 5", "fuente": "Cuadro p. 10; leído en la imagen"}
+  ],
+  "baja_temeraria": {"texto": "La oferta puede ser anormalmente baja «cuando su cuantía sea inferior en más de diez unidades porcentuales a la media aritmética de las ofertas admitidas». Se sigue el procedimiento del art. 149 LCSP.", "fuente": "Cuadro p. 11 (apdo. 18); leído en la imagen"},
+  "cierre": {
+   "fecha_hora": {"texto": "10/12/2026, 23:59", "fuente": "Feed 643. El cuadro p. 6 (apdo. 10) fija 10 días hábiles desde la publicación, hasta las 23:59"},
+   "medio": {"texto": "Electrónica, por la Plataforma de Contratación del Sector Público", "fuente": "Cuadro de características p. 7 (apdo. 15)"}
+  },
+  "notas": [
+   "El baremo no dice cuántos puntos corresponden a 5 entornos on premise: pasa de «3 o 4» a «6 o 7».",
+   "Los tres subcriterios de experiencia suman los 25 puntos que fija el cuadro para ese criterio.",
+   "Caso frontera: las licencias son la prestación principal y los servicios técnicos son accesorios."
+  ]
+ },
+ {
+  "clave": "643|300/2026/00590|Área de Gobierno de Cultura, Turismo y Deporte",
+  "titulo_corto": "Plataforma web de clubes de lectura virtuales y licencias de ebooks (Madrid)",
+  "que_piden": {
+   "texto": "Arrendamiento de una plataforma web de clubes de lectura, accesible, adaptada a móvil y personalizable. Tiene salas, chat, foro, perfiles y buscador, y debe admitir al menos 3 clubes a la vez con 500 usuarios concurrentes cada uno. Incluye las licencias de ebooks, el mantenimiento, copias diarias, la asistencia técnica y 12 h/año de formación.",
+   "fuente": "PPT p. 1-2 (apdos. 1-2) y p. 3 (apdo. 3)"
+  },
+  "cuanto_pagan": {
+   "sin_iva": {"texto": "28.820,96 €", "fuente": "PCAP p. 37 (Anexo I, apdo. 5)"},
+   "con_iva": {"texto": "34.873,36 €", "fuente": "PCAP p. 37 (Anexo I, apdo. 5)"},
+   "valor_estimado": {"texto": "57.641,92 €, con la prórroga", "fuente": "PCAP p. 37 (Anexo I, apdo. 4)"},
+   "duracion": {"texto": "24 meses desde la fecha que indique la notificación de la adjudicación. Inicio previsto: 01/12/2026", "fuente": "PCAP p. 39 (Anexo I, apdo. 8)"},
+   "prorrogas": {"texto": "Hasta 24 meses, con un máximo de 4 años en total", "fuente": "PCAP p. 39 (Anexo I, apdo. 8)"},
+   "forma_pago": {"texto": "Factura trimestral por el importe adjudicado dividido entre 8. Por encima de 5.000 €, factura electrónica por FACe", "fuente": "PCAP p. 38-39 (Anexo I, apdo. 7)"}
+  },
+  "baremo": [
+   {"criterio": "1. Oferta económica", "puntos": 35, "como_se_calcula": "Y = M × (X / K). M: 35 puntos; X: descuento ofertado sobre el presupuesto base sin IVA; K: mayor descuento de las ofertas admitidas. Sin descuento, 0 puntos", "fuente": "PCAP p. 40-41 (Anexo I, apdo. 14); fórmula leída en la imagen"},
+   {"criterio": "2.1.1 Respuesta a incidencias de gravedad alta", "puntos": 12, "como_se_calcula": "Menos de 1 h: 12; de 1 h a menos de 2 h: 10; de 2 h a menos de 3 h: 8; sin reducir el máximo de 3 h: 0", "fuente": "PCAP p. 41-42"},
+   {"criterio": "2.1.2 Respuesta a incidencias de gravedad media", "puntos": 6, "como_se_calcula": "Menos de 8 h: 6; de 8 h a menos de 12 h: 4; de 12 h a menos de 24 h: 3; sin reducir el máximo de 24 h: 0", "fuente": "PCAP p. 41-42"},
+   {"criterio": "2.1.3 Respuesta a incidencias de gravedad baja", "puntos": 2, "como_se_calcula": "Menos de 24 h: 2; de 24 h a menos de 72 h: 1; sin reducir el máximo de 72 h: 0", "fuente": "PCAP p. 42"},
+   {"criterio": "2.2 Plazo de disponibilidad de los ebooks", "puntos": 15, "como_se_calcula": "Menos de 8 h: 15; de 8 h a menos de 12 h: 10; de 12 h a menos de 16 h: 5; de 16 h a menos de 20 h: 3; de 20 h a menos de 24 h: 1; 24 h: 0", "fuente": "PCAP p. 42"},
+   {"criterio": "2.3 Contenidos adicionales de la plataforma", "puntos": 30, "como_se_calcula": "7,5 puntos por cada uno: alojamiento audiovisual, sala de videoconferencia, programación de contenidos y foro general permanente", "fuente": "PCAP p. 42-43"}
+  ],
+  "baja_temeraria": {"texto": "Se mira la baja total: la baja del precio más estos porcentajes por los demás criterios. Incidencias altas: 0,40, 0,30 o 0,20 %; medias: 0,10, 0,05 o 0,04 %; bajas: 0,03 o 0,02 %. Ebooks: 0,50, 0,40, 0,30, 0,20 o 0,10 %. Cada contenido adicional: 0,10 %. En incidencias y ebooks, el porcentaje depende del tramo de plazo ofertado, de más rápido a más lento. Con 1 licitador es anormal una baja total superior a 25 unidades porcentuales. Con 2, la que supere en 20 unidades la de la otra oferta. Con 3 o más, la que exceda al menos en 10 unidades la media de las bajas totales de las ofertas admitidas.", "fuente": "PCAP p. 43-44 (Anexo I, apdo. 15)"},
+  "cierre": {
+   "fecha_hora": {"texto": "11/12/2026, 23:59", "fuente": "Feed 643. El PCAP p. 11 (cláusula 18) remite al anuncio de licitación"},
+   "medio": {"texto": "Electrónica, por PLACSP, en un sobre o archivo único. Si el envío se hace en dos fases con huella (hash), el archivo se puede entregar en 24 h en el Registro del Área de Cultura, Turismo y Deporte", "fuente": "PCAP p. 11 (cláusulas 18-19) y p. 40 (Anexo I, apdo. 13)"}
+  },
+  "notas": [
+   "El inicio previsto (01/12/2026) es anterior al cierre del plazo (11/12/2026). Así consta en el pliego.",
+   "Caso frontera: CPV 30211300, fuera de 72/48. Entra por palabra clave y por el contenido del PPT."
+  ]
+ },
+ {
+  "clave": "1044|2026-02|Fundación Vitoria-Gasteiz Araba Mobility Lab-Director Gerente",
+  "titulo_corto": "Comunicación y entorno digital: web, CRM y analítica (Mobility Lab)",
+  "que_piden": {
+   "texto": "Servicio integral de comunicación: estrategia, prensa, redes, diseño y eventos. Incluye también la gestión de la web: mantenimiento del CMS, nuevas páginas y funcionalidades, SEO, analítica, accesibilidad e integraciones. En CRM pide los requisitos, la comparativa de soluciones y la coordinación de la implantación. Exige presencia: un día a la semana el perfil de marketing digital y una vez al mes la persona responsable.",
+   "fuente": "PPT p. 3-4 (apdos. 2 y 3.1) y p. 7-8 (apdo. 3.7)"
+  },
+  "cuanto_pagan": {
+   "sin_iva": {"texto": "42.000,00 € según el feed. No consta en los pliegos: el PCAP remite al apartado B de un Cuadro de Características que no se ha podido obtener", "fuente": "Feed 1044 (TaxExclusiveAmount); PCAP p. 4 (cláusula 2.1)"},
+   "con_iva": {"texto": "No consta en los pliegos (tampoco en el feed)", "fuente": "PCAP p. 4 (cláusula 2.1, remite al apartado B)"},
+   "valor_estimado": {"texto": "42.000,00 € según el feed. No consta en los pliegos. No cuadra con la prórroga de un año que prevé el PPT", "fuente": "Feed 1044; PCAP p. 4 (cláusula 2.1); PPT p. 11 (apdo. 7)"},
+   "duracion": {"texto": "12 meses como máximo", "fuente": "PPT p. 11 (apdo. 7)"},
+   "prorrogas": {"texto": "Una anualidad. El PCAP remite las prórrogas al apartado R del cuadro, que no se ha podido obtener", "fuente": "PPT p. 11 (apdo. 7); PCAP p. 15 (cláusula 13.2.3)"},
+   "forma_pago": {"texto": "Factura mensual por el importe de adjudicación más IVA, dividido entre 12. Transferencia con vencimiento máximo de 30 días naturales", "fuente": "PPT p. 11 (apdo. 8)"}
+  },
+  "baremo": [
+   {"criterio": "Criterios de adjudicación, incluida la fórmula del precio", "puntos": null, "como_se_calcula": "No consta en los pliegos: el PCAP remite al apartado M del Cuadro de Características, que no está entre los documentos del feed", "fuente": "PCAP p. 10 (cláusula 7.5)"}
+  ],
+  "baja_temeraria": {"texto": "Los parámetros no constan en los pliegos: el PCAP remite al apartado N del Cuadro de Características, que no se ha podido obtener. Literal: «Respecto a ellas se estará a lo dispuesto en los artículos 149 de la LCSP y 85 del RGLCAP».", "fuente": "PCAP p. 9 (cláusula 7.4)"},
+  "cierre": {
+   "fecha_hora": {"texto": "09/12/2026, 23:59", "fuente": "Feed 1044. El PCAP p. 7 (cláusula 6) remite al apartado I del cuadro, que no se ha podido obtener"},
+   "medio": {"texto": "Sistema electrónico de licitación, al que se entra desde el portal de la Fundación, según el Anexo XIII. La dirección concreta no consta en los pliegos: está en el apartado E del cuadro", "fuente": "PCAP p. 7 (cláusula 6)"}
+  },
+  "notas": [
+   "Ficha incompleta: el feed solo trae el PCAP sin el Cuadro de Características y el PPT. Hay que pedir el cuadro o mirarlo en el enlace oficial antes de decidir si presentarse.",
+   "Caso frontera: el objeto principal es la comunicación (CPV 79340000) y la parte web es una de las prestaciones."
+  ]
+ }
+]

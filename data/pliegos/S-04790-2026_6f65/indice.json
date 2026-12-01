@@ -1,0 +1,27 @@
+{
+ "clave": "643|S-04790-2026|Compras de la Corporación de Radio y Televisión Española S.A.",
+ "expediente": "S-04790-2026",
+ "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q7FNF4boseO7JOCXkOhcDg%3D%3D",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "PLIEGOCONDGENERALES.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=aKOU3WH6VbDOtXftsSSqXJp/mPeDrk1TYPF5QWxXCy5gXdBYIrzOW7yIsICsYkwg5tHt13oZz08HGw0vNBR%2BS0/bCTSaJbSfRfqMRngB5SLDdQD9RyhUmzT4jZ2In4zL",
+   "archivo": "PCAP1_PLIEGOCONDGENERALES.pdf",
+   "bytes": 464702,
+   "paginas": 12,
+   "caracteres": 28857,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "PLIEGOTECNICO.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=REzdDAHhlvzeKZliL4xk4YOa2oJnRRZdtMQIZvQlLx09FeLBZ9f4H2i6Lcv81oMmYHauD9RikSIS6EIucJL7eKFCqt1F/4oUnfyJ3S0zz1qHAj0WEJrB5sP7amrh2jBD",
+   "archivo": "PPT1_PLIEGOTECNICO.pdf",
+   "bytes": 290246,
+   "paginas": 2,
+   "caracteres": 4405,
+   "pags_sin_texto": []
+  }
+ ]
+}

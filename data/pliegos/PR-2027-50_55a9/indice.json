@@ -1,0 +1,27 @@
+{
+ "clave": "1044|PR-2027-50|Departament de la Presidència",
+ "expediente": "PR-2027-50",
+ "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/c95c7518-40bc-4aed-bf2d-e391ddb591e5/300948211",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "50_PCAP_S.pdf",
+   "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830660/6B2C90BA15F109504C0E200EBCD0DB33",
+   "archivo": "PCAP1_50_PCAP_S.pdf",
+   "bytes": 972263,
+   "paginas": 49,
+   "caracteres": 152866,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "50_PPT_S.pdf",
+   "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830661/57A93D3C8158601B092856C472D42A09",
+   "archivo": "PPT1_50_PPT_S.pdf",
+   "bytes": 247534,
+   "paginas": 5,
+   "caracteres": 11723,
+   "pags_sin_texto": []
+  }
+ ]
+}

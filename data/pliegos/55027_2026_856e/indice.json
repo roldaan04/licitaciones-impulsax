@@ -1,0 +1,37 @@
+{
+ "clave": "643|55027/2026|Concejalía Delegada del Ayuntamiento de Eivissa",
+ "expediente": "55027/2026",
+ "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GSVdLbvLasidkQsA7ROvsg%3D%3D",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "PCAP.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mlyhHThAZzZgdGksQJuauUYt%2BNiPFaj797DDctB9ZxMJsApunqpXk1DJE9b6GTnV4i22BOSznHqeIAFuBWvhCSbnoQ0sAPxw/gUYiemSJw0//q7NB2iMZvNyf0xrJmjt",
+   "archivo": "PCAP1_PCAP.pdf",
+   "bytes": 1635663,
+   "paginas": 48,
+   "caracteres": 528628,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "PPT.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=lIWKop0FieoGcEADg0tdLSu9Mpu9TCujGfTxmlfpYJfZN0GbEihw5ZAGRkmrDkn/k8btmH61DTauvOz0pRbn7PwudrBzsFvGmZMAXYzNID21aXEvq3KHa/AEHgtDrQw0",
+   "archivo": "PPT1_PPT.pdf",
+   "bytes": 400349,
+   "paginas": 13,
+   "caracteres": 141770,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "ANEXO",
+   "nombre": "CCC.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UKN6FB%2Bpg9jpnEu1O2v%2Bblr1MkCLBnCQyHYBIIQ0yPDEf8s8Ja6F8SzIgTOUqbtIId7bQ5sycgQsRDFjU0eyY7rKhldWBBiE24spi6r/LVT3GVhXrFFqN7yFncy7YfRK",
+   "archivo": "ANEXO1_CCC.pdf",
+   "bytes": 746218,
+   "paginas": 24,
+   "caracteres": 257499,
+   "pags_sin_texto": []
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "clave": "1044|962/2026|Parlamento Vasco-Mesa del Parlamento Vasco",
+ "expediente": "962/2026",
+ "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "PCAP.pdf",
+   "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999560&R01HNoPortal=true",
+   "archivo": "PCAP1_PCAP.pdf",
+   "bytes": 2417237,
+   "paginas": 88,
+   "caracteres": 335776,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "Agiri teknikoa.pdf",
+   "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999561&R01HNoPortal=true",
+   "archivo": "PPT1_Agiri_teknikoa.pdf",
+   "bytes": 126190,
+   "paginas": 5,
+   "caracteres": 7161,
+   "pags_sin_texto": []
+  }
+ ]
+}

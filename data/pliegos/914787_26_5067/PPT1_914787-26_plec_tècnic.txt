@@ -1,0 +1,122 @@
+=== PÁGINA 1 ===
+                                                                                                                                                                                                                                                                                                                                                                                                                        APROVAT
+
+
+
+
+
+           COORDINACIÓ SERVEIS DIGITALS
+             Exp.914778/2026
+
+       SUBSCRIPCIÓ DE LLICÈNCIES DE PROGRAMARI BIMCOLLAB
+
+        PLEC DE PRESCRIPCIONS TÈCNIQUES
+
+
+             1.  FINALITAT DEL PLEC
+
+
+                El present plec té per finalitat descriure els treballs a desenvolupar  i definir els àmbits, necessitats,
+
+             condicions i criteris tècnics generals que han de servir de base per a la realització de l’encàrrec que fa
+
+             l’AMB.
+
+
+             2.  ANTECEDENTS
+
+
+             Les competències assignades a l’Àrea Metropolitana de Barcelona (AMB) en matèria de gestió del
+
+                territori han fet que aquesta institució hagi adoptat la metodologia BIM en la gestió de les actuacions
+
+              d’índole arquitectònic. Aquesta metodologia ha implicat la necessitat d’emprar diferents aplicacions
+
+             informàtiques, entre les quals es troba BIMcollab Zoom i BIMcollab Nexus.
+
+
+             BIMcollab Zoom és un programari que permet manegar fitxers en format BCF (BIM Collaboration
+
+             Format). Aquest format és un estàndard per a la comunicació d’incidències d’un model BIM, aspecte
+
+            molt important des del punt de vista de col·laboració entre tots els actors que participen d’un projecte
+
+            BIM.
+                                                                                                                                                                                                                                                                            TECNIC
+             BIMcollab Zoom té una llicència bàsica que és gratuïta i una de pagament que s’anomena BIMcollab         PLEC          Zoom Pro, que és la que empren els tècnics BIM de l’AMB, ja que els hi permet:           -     1/2.:
+
+2)               ▪   Detecció de col·lisions ràpida i precisa.de                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      referènciat
+
+(2Carlos   11:28:40             ▪   Visualització de les incidències des de diferents punts de vista.                                                                                                                                BARCELONA            electrònic
+                                                                                         DEBARRIO,  TIC:22/10/2026                ▪   Agrupació de les incidències per tipologies.                                                                                                                                                                                                                                                                                   document    ServeiMORENA designatura                                                                                                                                                                                                            delLADECapDataHASH:E71E95E6DCA32A1A5E439C891DA0F91D146EA40A
+                ▪   Generació d’incidències per lots.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        impresa                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             :L8LQQ-6N7FV-84266
+                                                                                                                                                                                                                                                                                                                                                            còpia
+             Addicionalment, de cara a afavorir l’esmentada col·laboració, la versió avançada també incorpora la                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             :https://verificador.amb.cat/verificadorDocumento/homeuna                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     METROPOLITANAvalidacióa
+               possibilitat de connexió al BIMcollab Nexus, de forma que la interacció entre els actors d’un projecte            és
+      l'Usuari                                                                                                                                                                                                         per
+ a          BIM sigui encara més fluida i eficaç.                                                                                                           AREACodiVerificacióAquesta           10:04:45
+2)dePersonal
+
+(1      d'Atenció:22/10/2026ELIDA
+      d'OficinasignaturaBALLARIN,CapDataHASH:E71E95E6DCA32A1A5E439C891DA0F91D146EA40A
+
+                                                                                                       1
+=== PÁGINA 2 ===
+                                                                                                                                                                                                                                                                                                                                                                                                                        APROVAT
+
+
+
+
+
+          A l’actualitat l’AMB disposa d’un total de 2 subscripcions de llicències flotants del programari BIMcollab
+
+          Zoom Pro i 50 subscripcions de llicències de BIMcollab Nexus Premium Plan, les quals tenen associat un
+
+             contracte de manteniment amb validesa fins el mes d’octubre de 2024, inclòs. El marc tecnològic
+
+             desplegat  i les necessitats funcionals que el van promoure continuen sent vàlides, d’aquí que sigui
+
+             imprescindible la renovació de les esmentades subscripcions.
+
+
+             3.  OBJECTE
+
+
+              L’objecte de la contractació és el subministrament de les subscripcions de llicències dels programaris
+
+             BIMcollab Zoom Pro (2 llicències concurrents o flotants) i BIMcollab Nexus Premium Plan (50 usuaris).
+
+
+             4.  DURADA
+
+
+             La durada del contracte serà de 36 mesos, de conformitat amb el que estableix l’art 29 de la LCSP.
+
+
+                El contracte no preveu cap pròrroga.
+
+
+
+                                                                                                                                                                                                                                                                            TECNIC
+                                                                                                                                                                                   PLEC
+                                             -     2/2.:
+
+
+
+
+
+2)de                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      referènciat
+
+(2
+Carlos   11:28:40                                                                                                                                                                                                                                                                                                                                                                                                                  BARCELONA            electrònic
+BARRIO,  TIC:22/10/2026                                                                                         DE         document    ServeiMORENA designatura                                                                                                                                                                                                            delLADECapDataHASH:E71E95E6DCA32A1A5E439C891DA0F91D146EA40A
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        impresa                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             :L8LQQ-6N7FV-84266
+                                                                                                                                                                                                                                                                                                                                                            còpia                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             :https://verificador.amb.cat/verificadorDocumento/homeuna                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     METROPOLITANAvalidacióa                                                                                                                                           és
+      l'Usuari                                                                                                                                                                                                         per
+ a                                                                                                                                                                                   AREACodiVerificacióAquesta           10:04:45
+2)dePersonal
+
+(1      d'Atenció:22/10/2026ELIDA
+      d'OficinasignaturaBALLARIN,CapDataHASH:E71E95E6DCA32A1A5E439C891DA0F91D146EA40A
+
+                                                                                                       2

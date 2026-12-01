@@ -1,0 +1,41 @@
+{
+ "clave": "643|LIC_000014/2026|Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.",
+ "expediente": "LIC_000014/2026",
+ "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "PCAP.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=P58Z26Ns4HsL8qFLSC2g8Tfjm9X025Fx4TfEbAX%2BNiPdQ0i1/ECO5mNfcdDglem81YN3WeXxCeE86rCBPGfKG/R0VOfjzFKMUMXt/8pxRk0ZyAJWGsSt0OzTSTyw9JAs",
+   "archivo": "PCAP1_PCAP.pdf",
+   "bytes": 908677,
+   "paginas": 35,
+   "caracteres": 136937,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "PPT.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1JNPi5gbZ6xxK/LDHEBZuG0Ga0g7CZW83ySH9Ao2YAstSegQTE2ilAcKrUjnMPXFr/zTTVPVZ5OkxM1q6wDJYYEpqYIqvwH9ESAUIh/JxpaB0nvVKRzfe4rpHcnlPhSZ",
+   "archivo": "PPT1_PPT.pdf",
+   "bytes": 490304,
+   "paginas": 20,
+   "caracteres": 49455,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "ANEXO",
+   "nombre": "LIC_000014_2026.xml",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=J8D7qk5zynL%2BvMCkO0E/f07CaYErTFvcTDmIgiN/HOzK7AV%2BntFYce8vw0QQW6B/GdmVmQeRd2ZFu4cJZI8k0ZzDR91FR2fMtsIi7Jo/u0EC1/zDIE0Kw/PWNnLS0Z0z",
+   "archivo": "ANEXO1_LIC_000014_2026.bin",
+   "bytes": 133511
+  },
+  {
+   "tipo": "ANEXO",
+   "nombre": "ANNEXOS EDITABLES.docx",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=F1/IifTYmuJbAxqccFu5sbEiMuVOLWDVWhJePRvQ/8an4tRxfQqse0yuMqUYYy49kXfpWWD4DaFKXvAqKKiki8s4uNLptkhGxes0UtTQ8qgZyAJWGsSt0OzTSTyw9JAs",
+   "archivo": "ANEXO2_ANNEXOS_EDITABLES.zip",
+   "bytes": 6046754
+  }
+ ]
+}

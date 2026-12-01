@@ -1,0 +1,27 @@
+{
+ "clave": "1044|914787/26|Àrea Metropolitana de Barcelona",
+ "expediente": "914787/26",
+ "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "914787-26 plec administratiu.pdf",
+   "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832984/EF1E0635F2287EBC3D59A69CD4E58ECD",
+   "archivo": "PCAP1_914787-26_plec_administratiu.pdf",
+   "bytes": 1117139,
+   "paginas": 27,
+   "caracteres": 285678,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "914787-26 plec tècnic.pdf",
+   "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832987/98FF69252160B7565D9957764062280C",
+   "archivo": "PPT1_914787-26_plec_tècnic.pdf",
+   "bytes": 428577,
+   "paginas": 2,
+   "caracteres": 22408,
+   "pags_sin_texto": []
+  }
+ ]
+}

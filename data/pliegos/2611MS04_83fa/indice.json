@@ -1,0 +1,27 @@
+{
+ "clave": "1044|2611MS04|Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA)",
+ "expediente": "2611MS04",
+ "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb-abf9-fda32fbc0089/300947898",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "PCA QC 2611MS04.pdf",
+   "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829724/7FAD866EDDC8DBBACBE3752C26E01977",
+   "archivo": "PCAP1_PCA_QC_2611MS04.pdf",
+   "bytes": 334872,
+   "paginas": 25,
+   "caracteres": 65667,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "PPT 2611MS04.pdf",
+   "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829725/925E93E27BC2C1A81C6AF6B604672CAA",
+   "archivo": "PPT1_PPT_2611MS04.pdf",
+   "bytes": 77716,
+   "paginas": 1,
+   "caracteres": 1174,
+   "pags_sin_texto": []
+  }
+ ]
+}

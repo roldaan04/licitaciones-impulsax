@@ -1,0 +1,27 @@
+{
+ "clave": "643|7848/2026|Junta de Gobierno Local del Ayuntamiento de Guadix",
+ "expediente": "7848/2026",
+ "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OfxCd91eQOR4zIRvjBVCSw%3D%3D",
+ "docs": [
+  {
+   "tipo": "PCAP",
+   "nombre": "PCAP.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=N8L2aW%2BwmqvIFfdXD/74BuaFzeGmtXHnG%2BPuFvQz91OJMX3NRS1XCY95w5YFEmgKJG4XKzRqA45FnRwxkRim/bKYS5jIHamskLs/pK56HQYZyAJWGsSt0OzTSTyw9JAs",
+   "archivo": "PCAP1_PCAP.pdf",
+   "bytes": 687576,
+   "paginas": 32,
+   "caracteres": 343100,
+   "pags_sin_texto": []
+  },
+  {
+   "tipo": "PPT",
+   "nombre": "PPT.pdf",
+   "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=YeiBP%2BFLnNiyLcllftlNlim/IDup/pB243z1Vqnn27eVN65qieasmoMUSgmNARGT/NT9W1WuSb/ONZDVGHgGvzQ%2B0WeWMLSmgbqH/KNy9P/fdyQgZAdTm3EfcUAC7CJ6",
+   "archivo": "PPT1_PPT.pdf",
+   "bytes": 1964128,
+   "paginas": 19,
+   "caracteres": 194380,
+   "pags_sin_texto": []
+  }
+ ]
+}

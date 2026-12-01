@@ -1,0 +1,1171 @@
+=== PÁGINA 1 ===
+                           Fundación Vitoria-Gasteiz Araba Mobility Lab Fundazioa
+
+                             Expediente: 2026-02
+                         Documento: Pliego de Cláusulas Administrativas Particulares
+                            Asunto: Contratación Comunicación y Diseminación de los Proyectos del
+                          Programa de Datos Espaciales.
+
+
+   PLIEGO DE CLÁUSULAS ADMINISTRATIVAS
+PARTICULARES DEL CONTRATO PARA EL SERVICIO
+   INTEGRAL DE COMUNICACIÓN, DIFUSIÓN Y
+GESTIÓN DEL ENTORNO DIGITAL DE MOBILITY LAB
+VITORIA-GASTEIZ, INCLUYENDO LA COMUNICACIÓN
+   Y DISEMINACIÓN DE LOS PROYECTOS DEL
+     PROGRAMA DE DATOS ESPACIALES
+
+                    Fundación Vitoria-Gasteiz Araba Mobility Lab Fundazioa
+
+
+
+
+
+                                Vitoria-Gasteiz | 18 de noviembre de 2026
+                                     www.mobilitylab.eus
+=== PÁGINA 2 ===
+1.- OBJETO DEL CONTRATO, NORMAS APLICABLES Y FORMA DE ADJUDICACIÓN .................................................. 1
+2.- VALOR ESTIMADO DEL CONTRATO, PRESUPUESTO BASE DE LA LICITACIÓN Y TIPO DE LICITACIÓN.
+PRESUPUESTO MÁXIMO Y PRECIOS UNITARIOS. EXISTENCIA DE CRÉDITO Y PRECIO DEL CONTRATO ................... 1
+3.- REVISIÓN DE PRECIOS ........................................................................................................................................... 2
+4.- PLIEGOS, DOCUMENTACIÓN E INFORMACIÓN COMPLEMENTARIA ................................................................... 2
+5.- EMPRESAS LICITADORAS ....................................................................................................................................... 2
+6.- DOCUMENTACIÓN EXIGIDA PARA SU ADMISIÓN A LA LICITACIÓN .................................................................... 4
+   6.1.- SOBRE A: CAPACIDAD PARA CONTRATAR. .................................................................................................... 4
+   6.2.- SOBRE B: REQUISITOS TÉCNICOS, CRITERIOS DEPENDIENTES DE JUICIO DE VALOR Y COMPROMISO DE
+  ADSCRIPCIÓN DE MEDIOS. ..................................................................................................................................... 5
+   6.3.- SOBRE C: PROPOSICIÓN ECONÓMICA Y DOCUMENTACIÓN RELATIVA AL RESTO DE CRITERIOS
+  EVALUABLES MEDIANTE FÓRMULAS. .................................................................................................................... 5
+   6.4.- COMPROBACIÓN DE LA DOCUMENTACIÓN .................................................................................................. 5
+7.- CALIFICACIÓN DE LA DOCUMENTACIÓN .............................................................................................................. 5
+   7.1.- COMITÉ DE VALORACIÓN ............................................................................................................................... 5
+   7.2.- EXAMEN DE LAS PROPOSICIONES. ................................................................................................................. 6
+   7.3.- CALIFICACIÓN DE LAS PROPOSICIONES. ........................................................................................................ 6
+   7.4.- OFERTAS ANORMALMENTE BAJAS. ............................................................................................................... 6
+   7.5.- EVALUACIÓN DE LAS PROPOSICIONES. ......................................................................................................... 7
+8.- CLASIFICACIÓN DE LAS OFERTAS Y DOCUMENTACIÓN A PRESENTAR POR LA EMPRESA LICITADORA
+PROPUESTA COMO ADJUDICATARIA ......................................................................................................................... 7
+9.- GARANTÍA DEFINITIVA .......................................................................................................................................... 9
+10.- ADJUDICACIÓN Y NOTIFICACIÓN ........................................................................................................................ 9
+11.- OBLIGACIONES PREVIAS A LA FORMALIZACIÓN DEL CONTRATO .................................................................... 10
+12.- FORMALIZACIÓN DEL CONTRATO ..................................................................................................................... 11
+13.- EJECUCIÓN DEL CONTRATO .............................................................................................................................. 11
+   13.1.- DIRECCIÓN E INSPECCIÓN DE LA EJECUCIÓN. ........................................................................................... 11
+   13.2.- NORMAS GENERALES RELATIVAS A LA EJECUCIÓN DEL CONTRATO. ....................................................... 12
+   13.3.- FUERZA MAYOR. ......................................................................................................................................... 12
+   13.4.- PENALIDADES POR EJECUCIÓN DEFECTUOSA, INCUMPLIMIENTO PARCIAL Y DEMORA. ........................ 12
+   13.5.- DAÑOS Y PERJUICIOS. ................................................................................................................................ 13
+   13.6.- NORMAS GENERALES RELATIVAS AL TRABAJO CONTRATADO. ............................................................... 13
+   13.7.- TRABAJOS DEFECTUOSOS O MAL EJECUTADOS. ....................................................................................... 15
+   13.8.- ABONOS A LA EMPRESA CONTRATISTA. ................................................................................................... 15
+   13.9.- OBLIGACIONES DE LA EMPRESA CONTRATISTA DE CARÁCTER ESPECÍFICO Y GASTOS EXIGIBLES. ......... 15
+  13.10.- CONDICIONES ESPECIALES DE EJECUCIÓN. .............................................................................................. 17
+  13.11.- CESIÓN DEL CONTRATO Y SUBCONTRATACIÓN. ..................................................................................... 17
+  13.12.- MODIFICACIÓN DEL CONTRATO. ............................................................................................................. 17
+  13.13.- SUSPENSIÓN DEL CONTRATO. ................................................................................................................. 18
+  13.14.- RECEPCIÓN Y LIQUIDACIÓN DEL CONTRATO. ......................................................................................... 18
+  13.15.- PLAZO DE GARANTÍA. ............................................................................................................................... 18
+  13.16.- RESOLUCIÓN DEL CONTRATO. ................................................................................................................. 19
+=== PÁGINA 3 ===
+13.17.- CONFIDENCIALIDAD. ................................................................................................................................ 19
+=== PÁGINA 4 ===
+1.- OBJETO DEL CONTRATO, NORMAS APLICABLES Y FORMA DE ADJUDICACIÓN
+
+1.1.- El objeto del presente contrato lo constituye la prestación del servicio integral de comunicación, difusión y
+gestión del entorno digital de Mobility Lab Vitoria-Gasteiz, incluyendo la comunicación y diseminación de los
+proyectos del Programa de Datos Espaciales, tal y como se describe en el apartado A) del Cuadro de Características
+que se adjunta al presente Pliego y en el Pliego de Prescripciones Técnicas Particulares (Expediente 2026-02).
+
+1.2.- El objeto del contrato no se encuentra dividido en lotes, según lo indicado en el apartado A) del Cuadro de
+Características.
+
+1.3.- La prestación del servicio se ajustará a las condiciones que figuran en este Pliego y en el de Prescripciones
+Técnicas.
+
+A todos los efectos, el presente Pliego de Cláusulas Administrativas Particulares, la Carátula, el Pliego de
+Prescripciones Técnicas y sus Anexos tendrán el carácter de documentos contractuales, y como tales regularán los
+derechos y obligaciones de las partes y deberán ser firmados en prueba de conformidad por la empresa
+adjudicataria en el acto de formalización del contrato.
+
+1.4.- La contratación se regulará por lo establecido en este Pliego, el de Prescripciones Técnicas, por la Ley 9/2017,
+de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las
+Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014 (LCSP), por
+el Real Decreto 1098/2001, de 12 de octubre, por el que se aprueba el Reglamento General de la Ley de Contratos
+de las Administraciones Públicas (RGLCAP), y por cualesquiera otras disposiciones que regulen la contratación tanto
+a nivel estatal como de la Comunidad Autónoma de Euskadi que resulten aplicables.
+
+1.5.- El contrato se adjudicará por el procedimiento abierto previsto en los artículos 156 a 158 de la LCSP, y por los
+artículos correspondientes del RGLCAP o disposición reglamentaria que la sustituya.
+
+
+2.- VALOR ESTIMADO DEL CONTRATO, PRESUPUESTO BASE DE LA LICITACIÓN Y TIPO DE LICITACIÓN.
+PRESUPUESTO MÁXIMO Y PRECIOS UNITARIOS. EXISTENCIA DE CRÉDITO Y PRECIO DEL CONTRATO
+
+2.1.- El valor estimado del contrato, el importe del presupuesto base de la licitación y el tipo de licitación son los
+que figuran en el apartado B) del Cuadro de Características del presente Pliego.
+En caso de que el precio del contrato se formule en términos de precios unitarios en función de las necesidades de
+la Fundación Vitoria-Gasteiz Araba Mobility Lab Fundazioa (en adelante, la Fundación), el presupuesto máximo del
+contrato y los precios unitarios son los que figuran en el apartado B) del Cuadro de Características del presente
+contrato.
+
+2.2.- Existe el crédito preciso para atender a las obligaciones económicas que se deriven para la Fundación del
+cumplimiento de este contrato, consignado en la aplicación presupuestaria que figura en el apartado C) del Cuadro
+de Características.
+
+En el caso de que se indique que se trata de la tramitación anticipada de un expediente de gastos, el inicio de la
+ejecución de las prestaciones quedará condicionado a la existencia de crédito adecuado y suficiente en la
+agrupación presupuestaria vigente en el ejercicio al que corresponda.
+
+2.3.- El precio del contrato será el que resulte de la adjudicación de este y no podrá superar el tipo de licitación
+formulado por la Fundación.
+
+A todos los efectos, se entenderá que el precio del contrato comprende todos los gastos directos e indirectos que
+la empresa contratista deba realizar para la normal ejecución de la prestación contratada, y cualesquiera otras
+tasas, impuestos y licencias que resulten de aplicación.
+
+
+                                                1
+=== PÁGINA 5 ===
+3.- REVISIÓN DE PRECIOS
+
+3.1.- La ejecución del contrato se realizará a riesgo y ventura de la empresa contratista.
+
+3.2.- Para la procedencia inicial o para la improcedencia de la revisión de precios, se estará a lo indicado en el
+apartado D) del Cuadro de Características. Cuando la revisión no proceda, se hará constar así en el expresado
+apartado. Cuando la revisión de precios inicialmente proceda, se indicará en el citado apartado el índice o los
+índices o fórmulas polinómicas que se aplicarán, en su caso, para la citada revisión. El régimen jurídico de la revisión
+de precios será el establecido en los artículos 103 a 105 de la LCSP y en los artículos 104, 105 y 106 del RGLCAP.
+
+3.3.- En el supuesto de que el Cuadro de Características no contemple la revisión de precios, dicha circunstancia no
+se modificará por la prórroga del plazo de ejecución, salvo que ésta esté motivada por causa imputable a la
+Fundación o por casos de fuerza mayor conforme al artículo 239 de la LCSP.
+
+3.4.– En el supuesto de que la Carátula contemple la revisión de precios, ésta únicamente procederá cuando el
+contrato se hubiese ejecutado en el 20 por 100 de su importe y hayan transcurrido dos años desde su formalización,
+de tal modo que ni el porcentaje del 20 por 100 ni los dos primeros años de ejecución, contados desde la
+formalización del contrato pueden ser objeto de revisión, tal y como establece el artículo 103 de la LCSP.
+
+
+4.- PLIEGOS, DOCUMENTACIÓN E INFORMACIÓN COMPLEMENTARIA
+
+Los Pliegos de Cláusulas Administrativas Particulares, de Prescripciones Técnicas y demás documentación
+complementaria estarán disponibles en el Perfil de Contratante y, en los casos señalados en el artículo 138.2 de la
+LCSP, en las Oficinas de la Fundación citado en el apartado E) del Cuadro de Características, durante las horas de
+oficina al público, hasta la terminación del plazo de presentación de proposiciones.
+
+Con anterioridad a la presentación de proposiciones, las empresas interesadas podrán tomar contacto con dicho
+Servicio al objeto de tratar sobre las circunstancias específicas que concurren en la presente licitación.
+
+En caso de que una empresa interesada solicite, en tiempo hábil, información adicional sobre los pliegos y demás
+documentación complementaria, se estará a lo dispuesto en el artículo 138 de la LCSP y artículo 78 del RGLCAP, en
+los plazos allí establecidos.
+
+La información que se solicite sobre los pliegos y sobre la documentación complementaria deberá facilitarse, al
+menos, seis días antes de la fecha límite fijada para la presentación de ofertas (tres en el caso de tramitación
+urgente, excepto en los contratos sujetos a regulación armonizada, que será cuatro), siempre que la petición se
+haya presentado al menos con doce días de antelación o con la antelación que el órgano de contratación, atendidas
+las circunstancias del contrato y del procedimiento, haya señalado en los pliegos, tal y como se establece en el
+apartado E) del Cuadro de Características.
+
+En el caso en que lo solicitado sean aclaraciones a lo establecido en los Pliegos de Prescripciones Técnicas,
+Administrativas Particulares o resto de documentación, las respuestas tendrán carácter vinculante y se harán
+públicas en el Perfil de Contratante.
+
+Toda la información relativa al expediente contractual, así como cualquier otro dato e información referente a la
+actividad contractual de la Fundación, se publicará en el Perfil de Contratante, de acuerdo con lo establecido en el
+artículo 63 de la LCSP.
+
+El acceso público al Perfil de Contratante se realizará a través del portal institucional de la Fundación, indicado en
+el citado apartado E) del Cuadro de Características.
+
+
+5.- EMPRESAS LICITADORAS
+
+
+
+                                                2
+=== PÁGINA 6 ===
+5.1. Podrán presentar ofertas en la licitación objeto del contrato y en la forma que se especifica más adelante, las
+personas naturales o jurídicas, españolas o extranjeras que, tengan plena capacidad de obrar, no estén incursas en
+alguna prohibición de contratar establecidas en el artículo 71 de la LCSP, y acrediten sus solvencias económica y
+financiera y técnica o profesional, o, en los casos en que así lo exija la LCSP, se encuentren debidamente clasificadas.
+
+Las empresas deberán contar, asimismo, con la habilitación empresarial o profesional que, en su caso, sea exigible
+para la realización de la actividad o prestación que constituya el objeto del contrato, especificada en el apartado F)
+del Cuadro de Características.
+
+Las personas jurídicas sólo podrán licitar a contratos cuyas prestaciones estén comprendidas dentro de los fines,
+objeto o ámbito de actividad que, a tenor de sus estatutos o reglas fundacionales, les sean propios.
+
+Para acreditar la solvencia necesaria para celebrar un contrato determinado, la empresa podrá basarse en la
+solvencia y medios de otras entidades, independientemente de la naturaleza jurídica de los vínculos que tenga con
+ellas, siempre que demuestre que, durante toda la ejecución del contrato, dispondrá efectivamente de esa
+solvencia y medios y la entidad a la que recurra no está incursa en ninguna prohibición de contratar, de acuerdo
+con lo establecido en el artículo 75 de la LCSP.
+
+Podrán, igualmente, presentar proposiciones las uniones de empresas que se constituyan temporalmente al efecto
+de conformidad con el artículo 69 de la LCSP. Cada una de las empresas que componen la agrupación, deberá
+acreditar su capacidad de obrar y la solvencia económica, financiera y técnica o profesional, con la presentación de
+la documentación a que hacen referencia las cláusulas siguientes, debiendo indicar en documento privado los
+nombres y circunstancias de las empresas que la suscriban, la participación de cada una de ellas y la persona o
+entidad que, durante la vigencia del contrato ha de ostentar la plena representación de todas ellas frente a la
+Fundación y que asumen el compromiso de constituirse formalmente en Unión Temporal de Empresas en caso de
+resultar adjudicataria. El citado documento deberá estar firmado por las personas representantes de cada una de
+las empresas componentes de la Unión.
+
+5.2. La presentación de la solicitud de participación y, en su caso, de la proposición supone:
+
+         a) La aceptación incondicionada de las cláusulas de este Pliego, las especificaciones del Cuadro de
+         Características, del Pliego de Prescripciones Técnicas y del resto de los documentos contractuales, en su
+        totalidad y sin salvedad o reserva alguna.
+
+        b) La declaración responsable de la exactitud de todos los datos presentados y de que reúne todas y cada
+       una de las condiciones exigidas para la contratación de las prestaciones objeto de la contratación.
+
+         c) La autorización al Comité y al Órgano de Contratación para consultar los datos recogidos en el Registro
+         Oficial de Licitadores y Empresas Clasificadas del Sector Público o en las listas oficiales de operadores
+       económicos de un Estado miembro de la Unión Europea.
+
+No podrán concurrir en este procedimiento las empresas que, bien directamente o bien indirectamente mediante
+empresas a ellas vinculadas, hayan participado en la elaboración, en su caso, de las especificaciones técnicas o de
+los documentos preparatorios del contrato o hubieran asesorado al órgano de contratación durante la preparación
+del procedimiento de la presente contratación, siempre que dicha participación pueda falsear la competencia o
+suponer un trato privilegiado con respecto al resto de las empresas licitadoras.
+
+Cada empresa licitadora no podrá presentar más que una sola proposición. Tampoco podrá suscribir ninguna
+propuesta en agrupación temporal con otras empresas, si lo ha hecho individualmente. La infracción de estas
+normas dará lugar automáticamente a la no admisión de todas las proposiciones por ella presentadas.
+
+No obstante, cuando se haya previsto en el apartado G) del Cuadro de Características las empresas licitadoras
+podrán presentar más de una variante, conforme a los elementos y condiciones que se determinen en el mismo.
+
+
+
+                                                3
+=== PÁGINA 7 ===
+En ese caso, presentarán, junto con la proposición económica normal, las demás proposiciones que correspondan
+a las distintas soluciones que aporten, haciendo constar la justificación de cada una de ellas además de los datos
+exigidos en el modelo de proposición económica
+
+6.- DOCUMENTACIÓN EXIGIDA PARA SU ADMISIÓN A LA LICITACIÓN
+
+El sistema de licitación y contratación electrónicas permite presentar proposiciones y solicitudes de participación,
+enviar y recibir documentos y firmar contratos, y se encuentra accesible a través del portal institucional de la
+Fundación, indicado en el citado apartado E) del Cuadro de Características.
+
+La presentación de proposiciones y solicitudes de participación se llevará a cabo utilizando dicho sistema de
+licitación y contratación electrónicas, de acuerdo con las instrucciones que se contienen en el Anexo XIII, y podrá
+realizarse hasta el último día del plazo señalado en el apartado I) del Cuadro de Características. Si el último día del
+plazo fuera inhábil, éste se entenderá prorrogado al primer día hábil siguiente.
+
+La empresa licitadora deberá presentar dos o tres sobres cerrados (A, B y C, en el caso de que así se prevea en el
+apartado J del Cuadro de Características) con la documentación que luego se especifica, indicando en cada uno de
+ellos:
+
+         a) La licitación a que concurre.
+
+        b) Denominación de la empresa.
+
+         c) Nombre y apellidos de quien firme la proposición y el carácter con que lo hace, todo ello de forma
+         legible.
+
+Los sobres deberán estar, necesariamente, firmados por la persona que represente a la empresa licitadora.
+
+Si la proposición la realizan varias empresas con el compromiso de constituirse en Unión Temporal de Empresas,
+deberá estar firmada por la persona representante de cada una de ellas.
+
+Sin la concurrencia de ambos requisitos no será admitida la documentación si es recibida con posterioridad a la
+fecha y hora de la terminación del plazo de presentación. Transcurridos diez días naturales siguientes a la indicada
+fecha sin haberse recibido la documentación, ésta no será admitida en ningún caso.
+
+Una vez presentada una proposición no podrá ser retirada bajo ningún pretexto salvo causa justificada.
+6.1.- SOBRE A: CAPACIDAD PARA CONTRATAR.
+Deberán incluirse en este sobre una Declaración Responsable del/a Licitador/a, según MODELO que se recoge en
+el Anexo IV, de conformidad con el formulario normalizado del documento europeo único de contratación
+aprobado en el seno de la Unión Europea, indicando que cumple las condiciones establecidas legalmente para
+contratar con la Fundación contenidas en la Carátula y en el Pliego de Cláusulas Administrativas Particulares de la
+presente contratación, conforme a lo establecido en el artículo 140 de la LCSP.
+
+En los casos en que la empresa recurra a la solvencia y medios de otras empresas de conformidad con el artículo
+75 de la LCSP, cada una de ellas también deberá presentar una Declaración Responsable en la que figure la
+información pertinente para estos casos con arreglo al MODELO que se recoge en el Anexo IV.
+
+En lo que respecta a las empresas que concurran a la licitación agrupadas en UNIÓN TEMPORAL DE EMPRESAS, la
+aportación de la Declaración Responsable con arreglo al MODELO que se recoge en el Anexo V se realizará por cada
+una de las empresas que formen la Unión Temporal, debiendo presentar, asimismo, el documento en el que se
+indique el nombre y circunstancias de las empresas que constituyan la Unión Temporal y la participación de cada
+una de ellas, la designación del/a representante o apoderado/a único/a de la unión, así como que asumen el
+compromiso de constituirse formalmente en Unión Temporal en caso de resultar adjudicataria del contrato,
+conforme a lo establecido en el artículo 69.3 de la LCSP
+
+
+
+                                                4
+=== PÁGINA 8 ===
+La Declaración Responsable del/a Licitador/a, de conformidad con el formulario normalizado del documento
+europeo único de contratación aprobado en el seno de la Unión Europea, deberá incluir una dirección de correo
+electrónico de la empresa o, en su caso, de la UTE, a los efectos de poder cursar en el mismo las oportunas
+notificaciones, según lo señalado en la Disposición Adicional Decimoquinta de la LCSP.
+
+Así mismo, se incluirá en este sobre, la declaración expresa de formar parte de un grupo empresarial, en su caso,
+según el modelo que figura en el Anexo V.
+
+6.2.- SOBRE B: REQUISITOS TÉCNICOS, CRITERIOS DEPENDIENTES DE JUICIO DE VALOR Y COMPROMISO DE
+ADSCRIPCIÓN DE MEDIOS.
+
+En el caso de que así se prevea en el apartado J) del Cuadro de Características, deberán incluirse en este sobre
+aquellos documentos que permitan valorar los criterios de adjudicación establecidos en su apartado M) no
+evaluables mediante fórmulas, así como aquellos otros documentos que se prevean en el Pliego de Prescripciones
+Técnicas.
+
+Cuando así lo hagan constar en el apartado J) del Cuadro de Características, la Fundación podrá exigir a las empresas
+candidatas o licitadoras que además de acreditar su solvencia o, en su caso, clasificación, asuman el compromiso
+de adscribir a la ejecución del contrato los medios personales y materiales suficientes para llevarla a cabo
+adecuadamente, los cuales deberán detallar en su oferta según el modelo que figura en el Anexo II.
+
+Así mismo, se incluirá en este sobre, la declaración como confidencial de la información facilitada por la empresa,
+en su caso, según el modelo que figura en el Anexo III.
+
+En hoja independiente, figurará una relación numerada del contenido del sobre.
+6.3.- SOBRE C: PROPOSICIÓN ECONÓMICA Y DOCUMENTACIÓN RELATIVA AL RESTO DE CRITERIOS
+EVALUABLES MEDIANTE FÓRMULAS.
+La proposición económica expresará el valor ofertado como precio del contrato para la prestación del servicio
+objeto de licitación, indicándose, como partida independiente el importe del Impuesto sobre el Valor Añadido que
+deba ser repercutido, según el modelo que figura en el Anexo I.
+
+Se aportarán, además, los documentos que permitan valorar las ofertas de acuerdo con el resto de los criterios de
+adjudicación indicados en el apartado M) de la Carátula como evaluables mediante fórmulas.
+
+6.4.- COMPROBACIÓN DE LA DOCUMENTACIÓN
+La Fundación podrá comprobar, tanto antes como después de la adjudicación y durante la ejecución del contrato,
+la veracidad del contenido de los documentos incluidos en el sobre A, de la documentación aportada por la
+empresa adjudicataria relativa a su capacidad de contratar así como de los documentos que, en su caso, se
+consignen en la Carátula como acreditativos de las condiciones especiales de ejecución, entendiéndose que la
+falsedad de los datos y circunstancias presentados por la empresa puede ser causa de nulidad del contrato, en su
+caso, por incumplimiento imputable a la empresa contratista, con pérdida de la garantía definitiva constituida o,
+en su caso, indemnización por valor de aquélla si no se ha constituido o su importe equivalente si no se exige su
+constitución, debiendo indemnizar, además, a la Fundación los daños y perjuicios ocasionados en lo que excedan
+del importe de la garantía incautada
+
+
+7.- CALIFICACIÓN DE LA DOCUMENTACIÓN
+
+7.1.- COMITÉ DE VALORACIÓN
+
+Al efecto de examinar las proposiciones recibidas se constituirá el Comité de Valoración que estará integrada del
+modo que se establece en el apartado K) del Cuadro de Características.
+
+En el caso de que la valoración de los criterios cuya cuantificación dependa de un juicio de valor tenga atribuida
+una ponderación mayor que la correspondiente a los criterios evaluables de forma automática, corresponderá a
+
+
+
+                                                5
+=== PÁGINA 9 ===
+un comité formado por personal experto con cualificación apropiada o podrá encomendarse a un organismo
+técnico especializado, debidamente identificados en el apartado K) del Cuadro de Características.
+7.2.- EXAMEN DE LAS PROPOSICIONES.
+El Comité de Valoración examinará con carácter previo el contenido de los sobres A y verificará las Declaraciones
+Responsables presentadas en tiempo y forma. A los efectos de la expresada verificación, el presidente ordenará la
+apertura de los sobres. Si el Comité observare defectos materiales en la documentación presentada lo comunicará
+a las empresas interesadas; y concederá un plazo no superior a tres días hábiles para que la empresa licitadora
+subsane el error.
+
+El Comité de Valoración, una vez verificadas las Declaraciones Responsables presentadas y subsanados, en su caso,
+los defectos u omisiones advertidos, procederá a determinar  las empresas admitidas a  la  licitación, con
+pronunciamiento expreso sobre las rechazadas y sobre las causas de su rechazo.
+
+En su caso, el Comité de Valoración procederá a la apertura de los Sobres B (requisitos técnicos y documentación
+relativa a los criterios cuya ponderación depende de un juicio de valor). Una vez realizada la apertura de los Sobres
+B se entregará al órgano encargado de su valoración la documentación contenida en ellos.
+
+En el lugar, fecha y hora señalados en el apartado L) del Cuadro de Características, el Comité de Valoración
+procederá al acto público de apertura de los Sobres C, que contienen las proposiciones económicas y la
+documentación relativa al resto de criterios evaluables mediante fórmulas incluidos en el sobre C presentados por
+las empresas licitadoras admitidas.
+
+En él y antes de la apertura de los sobres C, se comunicará las empresas licitadoras admitidas y excluidas a la
+licitación como consecuencia de la verificación de las Declaraciones Responsables incluidas en los sobres A y se
+dará lectura a la valoración de los aspectos técnicos de las proposiciones a que se refiere la documentación
+contenida en los sobres B, cuando en la adjudicación deban tenerse en cuenta criterios de valoración de las ofertas
+cuya ponderación depende de un juicio de valor.
+
+7.3.- CALIFICACIÓN DE LAS PROPOSICIONES.
+Si alguna proposición no guardase concordancia con la documentación examinada y admitida, excediese del tipo
+de licitación, variara sustancialmente el modelo establecido, comportase error manifiesto en el importe de la
+proposición, o existiese reconocimiento por parte de la empresa licitadora de que adolece de error o inconsistencia
+que la hagan inviable, será desechada por el Comité de Valoración en resolución motivada (artículo 84 RGLCAP).
+
+En particular, será causa de exclusión de la oferta el incumplimiento de la obligación de presentación en sobre
+independiente del resto de la proposición de la documentación relativa a los criterios cuya ponderación dependa
+de un juicio de valor
+
+7.4.- OFERTAS ANORMALMENTE BAJAS.
+Serán consideradas ofertas anormalmente bajas aquéllas que se encuentren en los casos identificados de acuerdo
+con los parámetros que se especifican en el apartado N) del Cuadro de Características. Respecto a ellas se estará a
+lo dispuesto en los artículos 149 de la LCSP y 85 del RGLCAP.
+
+Cuando el Comité de Valoración hubiere identificado una o varias ofertas incursas en presunción de anormalidad,
+deberá requerir a la empresa licitadora o empresas licitadoras que las hubieren presentado dándoles plazo
+suficiente para que justifiquen y desglosen razonada y detalladamente el bajo nivel de los precios, de costes o
+cualquier otro parámetro en base al cual se haya definido la anormalidad de la oferta, mediante la presentación
+de aquella información y documentos que resulten pertinentes a estos efectos.
+
+El Comité de Valoración evaluará toda la información y documentación proporcionada por la empresa licitadora en
+plazo y elevará de forma motivada la correspondiente propuesta de aceptación o rechazo al órgano de
+contratación.
+
+
+
+                                                6
+=== PÁGINA 10 ===
+Si el órgano de contratación, considerando la justificación efectuada por la empresa licitadora y los informes
+técnicos pertinentes, estimase que la información recabada no explica satisfactoriamente el bajo nivel de los
+precios o costes propuestos por la empresa licitadora y que, por lo tanto, la oferta no puede ser cumplida como
+consecuencia de la inclusión de valores anormales, la excluirá de la licitación. En general se rechazarán las ofertas
+incursas en presunción de anormalidad  si están basadas en hipótesis o prácticas inadecuadas desde una
+perspectiva técnica, económica o jurídica.
+
+7.5.- EVALUACIÓN DE LAS PROPOSICIONES.
+El Comité de Valoración evaluará las proposiciones mediante los criterios de valoración que se recogen por orden
+decreciente de importancia y ponderación en el apartado M) del Cuadro de Características del presente contrato,
+pudiendo solicitar para ello cuantos informes técnicos estime pertinentes, y formulará la propuesta que estime
+pertinente al órgano de contratación. Cuando el único criterio a considerar sea el precio, se entenderá que la mejor
+oferta es la que incorpora el precio más bajo.
+
+En el caso de que dos o más proposiciones se encuentren igualadas como las más ventajosas desde el punto de
+vista de los criterios de valoración de las ofertas, resultará adjudicataria aquélla que resulte de la aplicación de los
+criterios de desempate señalados en el apartado M) del Cuadro de Características en el orden allí señalado.
+
+En defecto de ellos, el empate entre varias proposiciones tras la aplicación de los criterios de adjudicación del
+contrato se resolverá mediante la aplicación por orden de los criterios sociales recogidos en el artículo 147.2 de la
+LCSP, referidos al momento de finalizar el plazo de presentación de ofertas.
+
+
+8.- CLASIFICACIÓN DE LAS OFERTAS Y DOCUMENTACIÓN A PRESENTAR POR LA EMPRESA LICITADORA
+PROPUESTA COMO ADJUDICATARIA
+
+8.1.- El Comité de Valoración, de acuerdo con lo dispuesto en el artículo 150 de la LCSP elevará al órgano de
+contratación, clasificadas por orden decreciente, las proposiciones presentadas y que no hayan sido excluidas o
+declaradas desproporcionadas o anormales, junto con el acta y la propuesta de adjudicación.
+
+8.2.- La empresa licitadora en cuyo favor recaiga la propuesta de adjudicación, deberá acreditar ante el órgano de
+contratación, previamente a la adjudicación del contrato, la posesión y validez de los documentos acreditativos de
+su capacidad y solvencia exigidos en la cláusula 8.3 del Pliego de Cláusulas Administrativas Particulares.
+
+El momento decisivo para apreciar la concurrencia de los requisitos de capacidad y solvencia exigidos para
+contratar con la Fundación y la ausencia de prohibiciones de contratar será el de finalización del plazo de
+presentaciones de ofertas y deberán subsistir en el momento de formalización del contrato.
+
+Para dar cumplimiento a lo anterior, el correspondiente Servicio requerirá a la empresa licitadora que haya
+presentado la mejor oferta para que, dentro del plazo de diez días hábiles (cinco en el caso de tramitación urgente),
+a contar desde el siguiente a aquél en que hubiera recibido el requerimiento, presente la documentación
+justificativa de las circunstancias a las que se refieren las letras a) a c) del apartado 1 del artículo 140 y la
+documentación justificativa de hallarse al corriente en el cumplimiento de sus obligaciones tributarias y con la
+Seguridad Social (o autorice al órgano de contratación para obtener de forma directa la acreditación de ello), tanto
+de  la empresa licitadora como de aquellas otras empresas a cuyas capacidades se recurra, de disponer
+efectivamente de los medios que se hubiese comprometido a dedicar o adscribir a la ejecución del contrato
+conforme a lo exigido en el apartado J) de la Carátula, y de haber constituido la garantía definitiva que sea
+procedente en los términos señalados en la cláusula 9 del presente Pliego.
+
+8.3.- En relación con la documentación justificativa de las circunstancias a las que se refieren las letras a) a c) del
+apartado 1 del artículo 140 tanto de la empresa licitadora como de aquellas otras empresas a cuyas capacidades
+se recurra, deberá presentar los siguientes documentos:
+
+
+
+                                                7
+=== PÁGINA 11 ===
+         a) Documento Nacional de Identidad de la persona que presente la solicitud en nombre propio o como
+       apoderado.
+
+        b) La capacidad de obrar de las empresas que fueren personas jurídicas que se acreditará mediante
+        escritura de constitución y de modificación, en su caso, inscrita en el Registro Mercantil, cuando este
+        requisito fuera exigible conforme a la legislación mercantil que le sea aplicable. Si no lo fuere, la
+        acreditación de la capacidad de obrar se realizará mediante la escritura o documento de constitución,
+        estatutos o acto fundacional, en el que constaren las normas por las que se regula su actividad, inscritos,
+       en su caso, en el correspondiente Registro oficial.
+
+         c) Poder bastante al efecto a favor de las personas que comparezcan o firmen proposiciones en nombre
+       de otra. Si la empresa licitadora fuera persona jurídica, este poder deberá figurar inscrito en el Registro
+        Mercantil. Si se trata de un poder para acto concreto no es necesaria la inscripción en el Registro Mercantil,
+       de acuerdo con el artículo 94.1.5 del Reglamento del Registro Mercantil.
+
+        d) Los que justifiquen los requisitos de solvencia económica y financiera y técnica o profesional y, en su
+        caso, habilitación empresarial o profesional, y que se señalan en  el apartado F) del Cuadro de
+         Características, tanto en los términos establecidos en los artículos 87 y 90 de la Ley como en términos de
+       grupo o subgrupo de clasificación y de categoría mínima exigible, siempre que el objeto del contrato esté
+        incluido en el ámbito de clasificación de alguno de los grupos o subgrupos de clasificación vigentes,
+       atendiendo para ello al código CPV del contrato.
+
+Aquellas empresas licitadoras que se encuentren inscritas en un Registro Oficial de Licitadores y Empresas
+Clasificadas estarán eximidas de presentar la documentación señalada en los apartados b), c) y d). Esta exención
+se entiende únicamente respecto a aquellos documentos acreditativos de las circunstancias de capacidad y
+solvencia cuya acreditación pueda efectuarse mediante el propio certificado.
+
+Las circunstancias relativas a la capacidad, solvencia y ausencia de prohibiciones de contratar deberán concurrir en
+la fecha final de presentación de ofertas y subsistir en el momento de perfección del contrato.
+
+Las empresas que deseen  concurrir integradas en una unión temporal presentarán individualmente  la
+documentación exigida en los apartados precedentes.
+
+Los documentos deberán presentarse originales o mediante copias de estos que tengan carácter de auténticas,
+conforme a la legislación vigente.
+
+A los efectos establecidos en los artículos 65 a 76 y 95 de la LCSP, el correspondiente Servicio y el Comité de
+Valoración podrán recabar de la empresa aclaraciones sobre los certificados y documentos presentados o
+requerirle para la presentación de otros complementarios, lo que deberá cumplimentar en el plazo de cinco días
+hábiles desde el correspondiente requerimiento.
+
+En el caso de empresas extranjeras, se estará a lo dispuesto en el Anexo VI.
+
+8.4.- La acreditación del cumplimiento de las obligaciones tributarias y con la Seguridad Social se realizará mediante
+la aportación de los siguientes documentos:
+
+         a) Certificación expedida por la Administración Tributaria en que la empresa licitadora tenga su domicilio
+          fiscal, así como por las Administraciones Tributarias en que se hayan realizado o se realicen actividades
+        sujetas a tributación, acreditativas de que aquella se encuentra al corriente en el cumplimiento de sus
+        obligaciones tributarias.
+
+       Tratándose de  sociedades no  mercantiles o  entidades  carentes de  personalidad  jurídica,  la(s)
+         certificación(es) se referirán al titular o titulares de la sociedad, entidad o establecimiento.
+
+
+
+                                                8
+=== PÁGINA 12 ===
+        b) Último recibo del Impuesto de Actividades Económicas, o el alta en la matrícula de dicho Impuesto en
+         el caso de inicio de la actividad durante el presente ejercicio, en el epígrafe correspondiente al objeto del
+        contrato. Asimismo, se completará con una declaración responsable de no haberse dado de baja en la
+        matrícula del citado Impuesto, según el modelo que figura en el Anexo VII.
+
+         c) Certificado del Instituto Nacional de la Seguridad Social en el que se acredite hallarse al corriente en el
+       pago de las cuotas de dicha entidad.
+
+Quienes acrediten o hayan acreditado disponer de certificación vigente de inscripción en un Registro Oficial de
+Licitadores y Empresas Clasificadas, están exentos de presentar estas certificaciones en tanto se mantenga dicha
+vigencia y las circunstancias reflejadas en el correspondiente certificado no hayan experimentado variación,
+extremos que la empresa deberá manifestar expresamente en el documento en que se formalice el contrato, con
+la excepción de la declaración responsable de no haberse dado de baja en la matrícula del Impuesto de Actividades
+Económicas
+
+8.5.- De no cumplirse el requerimiento a que hace referencia el punto 8.2 anterior en el plazo señalado, se
+entenderá que la empresa licitadora ha retirado su oferta, procediéndose a exigirle el importe del 3 por ciento del
+presupuesto base de licitación, IVA excluido, en concepto de penalidad y a recabar la misma documentación a la
+empresa licitadora siguiente, por el orden en que hayan clasificado las ofertas.
+
+
+9.- GARANTÍA DEFINITIVA
+
+9.1.- La empresa licitadora que hubiera presentado la mejor oferta deberá constituir a disposición del órgano de
+contratación una garantía máxima de un 5 por 100 del precio final ofertado, excluido el Impuesto sobre el Valor
+Añadido, según se recoge en el apartado O) del Cuadro de Características.
+
+Cuando la cuantía del contrato se determine en función de precios unitarios, el importe de la garantía a constituir
+se fijará atendiendo al presupuesto máximo de la licitación, excluido el Impuesto sobre el Valor Añadido.
+
+En el caso de contratos con precios provisionales, el porcentaje se calculará con referencia al precio máximo fijado,
+excluido el Impuesto sobre el Valor Añadido.
+
+En los casos especiales previstos en el artículo 107.2 de la LCSP, si así consta en el apartado O) del Cuadro de
+Características, se podrá exigir garantía complementaria.
+
+9.2.- La Fundación requerirá a la citada empresa licitadora para que, dentro del plazo de diez días hábiles (cinco en
+el caso de tramitación urgente) a contar desde el siguiente a aquél en que hubiera recibido el requerimiento,
+presente la documentación acreditativa de haber constituido la garantía definitiva que sea procedente.
+
+De no cumplirse este requisito por causas a ella imputables, la Fundación no efectuará la adjudicación a su favor,
+siendo de aplicación lo dispuesto en el último párrafo del artículo 150.2 de la LCSP.
+
+9.3.- La garantía podrá constituirse en cualquiera de las formas establecidas en el artículo 108 de la LCSP, con los
+requisitos establecidos en el artículo 55 y siguientes del RGLCAP y de acuerdo con los modelos aprobados en los
+Anexos VIII, IX, X u XI.
+
+La garantía definitiva responderá de los conceptos mencionados en el artículo 110 de la LCSP.
+
+La devolución y cancelación de las garantías se efectuará de conformidad con lo dispuesto en el artículo 111 de la
+LCSP y el artículo 65 del RGLCAP.
+
+
+10.- ADJUDICACIÓN Y NOTIFICACIÓN
+
+10.1.- El órgano de contratación adjudicará el contrato dentro de los cinco días hábiles siguientes a la recepción de
+la documentación de la empresa propuesta como adjudicataria.
+
+                                                9
+=== PÁGINA 13 ===
+10.2.- Cuando el único criterio para seleccionar a la empresa adjudicataria del contrato sea el del precio, la
+adjudicación deberá recaer en el plazo máximo de quince días a contar desde el siguiente al de apertura de las
+proposiciones (ocho en el caso de tramitación urgente).
+
+Cuando para la adjudicación del contrato deban tenerse en cuenta una pluralidad de criterios, o utilizándose un
+único criterio sea este el del menor coste del ciclo de vida, el plazo máximo para efectuar la adjudicación será de
+dos meses a contar desde la apertura de las proposiciones, (un mes en el caso de tramitación urgente), salvo que
+se hubiese establecido otro en el apartado P) del Cuadro de Características.
+
+Si la proposición se contuviera en más de un sobre, de tal forma que estos deban abrirse en varios actos
+independientes, el plazo anterior se computará desde el acto de apertura del sobre A.
+
+10.3.- La Fundación tendrá alternativamente la facultad de adjudicar el contrato a la mejor oferta de conformidad
+con los criterios de adjudicación o declarar desierta la licitación, cuando no exista oferta o proposición alguna que
+sea admisible de acuerdo con los criterios que figuren en los pliegos.
+
+No obstante, en los términos previstos en el artículo 152 de la LCSP, la Fundación, antes de formalización del
+contrato, podrá renunciar a adjudicarlo por razones de interés público, o desistir del procedimiento tramitado,
+cuando éste adolezca de defectos no subsanables, debiendo compensar a las empresas licitadoras en ambos casos
+conforme a lo previsto en el artículo 152.3 de la LCSP.
+
+10.4.- La adjudicación deberá ser motivada, se notificará por medios electrónicos a las empresas candidatas o
+licitadoras y, simultáneamente, se publicará en el perfil de contratante en el plazo de quince días.
+
+La notificación deberá contener, en todo caso, la información necesaria que permita a los interesados en el
+procedimiento de adjudicación interponer recurso suficientemente fundado contra la decisión de adjudicación. En
+particular, expresará los siguientes extremos:
+
+         a) En relación con las empresas candidatas descartadas, la exposición resumida de las razones por las que
+        se haya desestimado su candidatura.
+
+        b) Con respecto a las empresas licitadoras excluidas del procedimiento de adjudicación, también en forma
+       resumida, las razones por las que no se haya admitido su oferta y un desglose de las valoraciones asignadas
+       a las distintas empresas licitadoras, incluyendo a la adjudicataria.
+
+         c) En todo caso, el nombre de la empresa adjudicataria, las características y ventajas de la proposición de
+         la empresa adjudicataria determinantes de que haya sido seleccionada la oferta de ésta con preferencia a
+         las que hayan presentado las restantes empresas licitadoras cuyas ofertas hayan sido admitidas.
+
+En la notificación y en el perfil de contratante se indicará el plazo en que debe procederse a su formalización,
+conforme al artículo 153.3 de la LCSP
+
+10.5.- Las proposiciones presentadas, tanto las declaradas admitidas como las rechazadas sin abrir o las
+desestimadas una vez abiertas, serán archivadas en su expediente. Adjudicado el contrato y transcurridos los plazos
+para la interposición de recursos sin que se hayan interpuesto, la documentación que acompaña a las proposiciones
+quedará a disposición de los interesados.
+
+En el caso de que las empresas licitadoras no lo soliciten en el plazo de un año, dicha documentación podrá ser
+destruida.
+
+
+11.- OBLIGACIONES PREVIAS A LA FORMALIZACIÓN DEL CONTRATO
+
+11.1.- Acusado recibo de la notificación de adjudicación, la empresa adjudicataria, antes de la formalización del
+contrato, deberá aportar copia de la póliza y justificante de pago de la prima de contratación de los contratos de
+
+
+                                               10
+=== PÁGINA 14 ===
+seguro indicados en el apartado Q) del Cuadro de Características, que la empresa adjudicataria haya contratado y
+mantendrá a su costa durante el plazo del contrato y el plazo de la garantía.
+
+Los límites asegurados serán aquéllos que la Fundación determine en función de las peculiaridades del servicio
+objeto de contratación.
+
+11.2.- Durante la vigencia del contrato, el órgano contratante podrá pedir a la empresa contratista que le exhiba la
+documentación correspondiente a dichos seguros, o que se le entregue copia de las pólizas o certificado de los
+mismos, así como que se le acredite estar al corriente en el pago de las primas, con la obligación, por parte de ésta,
+de cumplimentar dicho requerimiento, pudiendo, en caso contrario, el órgano contratante suspender el pago de
+las facturas y, en su caso, suspender el inicio del cómputo del plazo de garantía, sin que dicho periodo de suspensión
+sea computable a efectos de indemnizaciones, sin perjuicio de las demás responsabilidades a que hubiere lugar
+por causa de incumplimiento.
+
+
+12.- FORMALIZACIÓN DEL CONTRATO
+
+12.1.- El contrato que celebre la Fundación deberán formalizarse en documento administrativo que se ajuste con
+exactitud a las condiciones de la licitación. En el caso de que el contrato fuera adjudicado a una Unión Temporal
+de Empresas, éstas deberán acreditar dentro del plazo previsto en los apartados 12.2 y 3 siguientes la constitución
+de esta en escritura pública, cuya duración será coincidente con la del contrato hasta su extinción, y presentar el
+NIF asignado a la Unión Temporal de Empresas
+
+12.2.- Si el contrato es susceptible de recurso especial en materia de contratación, la formalización no podrá
+efectuarse antes de que transcurran quince días hábiles desde que se remita la notificación de la adjudicación a las
+empresas licitadoras.
+
+El órgano de contratación requerirá a la empresa adjudicataria para que formalice el contrato en plazo no superior
+a cinco días (tres en el caso de tramitación urgente) a contar desde el siguiente a aquél en que hubiera recibido el
+requerimiento, una vez transcurrido el plazo previsto en el párrafo anterior sin que se hubiera interpuesto recurso
+que lleve aparejada la suspensión de la formalización del contrato. De igual forma procederá cuando el órgano
+competente para la resolución del recurso hubiera levantado la suspensión.
+
+12.3.- En los restantes casos, la formalización del contrato deberá efectuarse no más tarde de los quince días
+hábiles siguientes (ocho en el caso de tramitación urgente) a aquél en que se practique la notificación de la
+adjudicación a las empresas licitadoras.
+
+12.4.- Cuando por causas imputables a la empresa adjudicataria no se hubiese formalizado el contrato dentro del
+plazo indicado, la Fundación le exigirá el importe del 3 por ciento del presupuesto base de licitación, IVA excluido,
+en concepto de penalidad, que se hará efectivo en primer lugar contra la garantía definitiva, si se hubiera
+constituido, sin perjuicio de lo establecido en la letra b) del apartado 2 del artículo 71 de la LCSP.
+
+En este caso, el contrato se adjudicará a la siguiente empresa licitadora por el orden en que hubieran quedado
+clasificadas las ofertas, previa presentación de la documentación establecida en la cláusula 8 del presente Pliego,
+resultando de aplicación los plazos establecidos en los apartados anteriores
+
+12.5.- Si la causa de la no formalización fuera imputable a la Fundación, se indemnizará a la empresa contratista
+por los daños y perjuicios ocasionados.
+
+12.6.- No podrá iniciarse la ejecución del contrato sin su previa formalización, excepto en los casos previstos para
+los expedientes que sean objeto de tramitación de emergencia.
+
+
+13.- EJECUCIÓN DEL CONTRATO
+
+13.1.- DIRECCIÓN E INSPECCIÓN DE LA EJECUCIÓN.
+
+                                               11
+=== PÁGINA 15 ===
+La Dirección del contrato será la persona, con titulación adecuada y suficiente, directamente responsable de la
+comprobación, coordinación y vigilancia de la correcta realización de la prestación pactada.
+
+Para el desempeño de su función podrá contar con la colaboración de personas a sus órdenes, que desarrollarán
+sus actividades en función de las atribuciones derivadas de sus títulos profesionales o de sus conocimientos
+específicos y que integrarán la dirección del contrato.
+
+La dirección designada por el órgano de contratación será comunicada a la empresa contratista por la Fundación
+en el plazo de quince días naturales a contar desde la formalización del contrato y dicha dirección procederá en
+igual forma respecto de su personal colaborador. Las variaciones serán puestas en conocimiento de la empresa
+contratista por escrito.
+
+13.2.- NORMAS GENERALES RELATIVAS A LA EJECUCIÓN DEL CONTRATO.
+13.2.1.- Ejecución de los trabajos. El contrato se ejecutará con estricta sujeción a las cláusulas estipuladas en el
+presente Pliego y de acuerdo con las instrucciones que para su interpretación diera a la empresa contratista la
+Fundación.
+
+La ejecución del contrato se realizará por la empresa contratista con las responsabilidades establecidas en el
+artículo 311 de la LCSP.
+
+Durante el desarrollo del contrato y hasta que se cumpla el plazo de garantía la empresa contratista es responsable
+de los defectos que puedan advertirse.
+
+13.2.2.- Responsabilidad por los trabajos y daños. La empresa adjudicataria será responsable de la calidad técnica
+de los trabajos que desarrolle y de las prestaciones y servicios realizados, así como de las consecuencias que se
+deduzcan para la Fundación o para terceros de las omisiones, errores, métodos inadecuados o conclusiones
+incorrectas en la ejecución del contrato. Será por su cuenta la indemnización de los daños que se originen a
+terceros.
+
+13.2.3.- Plazos de ejecución. La fecha de comienzo de los trabajos será a partir del día siguiente al de la firma del
+documento de formalización del contrato. El plazo de ejecución y los plazos parciales que, en su caso se
+establezcan, estarán referidos a la fecha de comienzo de los trabajos.
+
+En el supuesto de que la tramitación se haya declarado de urgencia, el plazo de inicio de la ejecución del contrato
+no podrá ser superior a quince días hábiles contados desde la formalización. Si se excediese este plazo, el contrato
+podrá ser resuelto, salvo que el retraso se debiera a causas ajenas a la Fundación contratante y a la empresa
+contratista y así se hiciera constar en la correspondiente resolución motivada.
+
+El plazo general de ejecución del contrato, los plazos parciales, en su caso, así como las posibles prórrogas, serán
+los que se fijen en el apartado R) del Cuadro de Características. El plazo contractual sólo será prorrogable cuando
+concurran las circunstancias y requisitos exigidos por la legislación vigente.
+
+13.3.- FUERZA MAYOR.
+En casos de fuerza mayor, y siempre que no exista actuación imprudente por parte de la empresa contratista, ésta
+tendrá derecho a una indemnización por los daños y perjuicios que se le hubieren causado.
+
+Tendrán la consideración de casos de fuerza mayor los establecidos en el artículo 239 de la LCSP que se tramitarán
+de conformidad con lo dispuesto en el artículo 146 del RGLCAP.
+
+13.4.- PENALIDADES POR EJECUCIÓN DEFECTUOSA, INCUMPLIMIENTO PARCIAL Y DEMORA.
+En caso de cumplimiento defectuoso de la prestación objeto del contrato, incumplimiento de los compromisos o
+de las condiciones especiales de ejecución del contrato que se hubiesen establecido, así como cuando la empresa
+contratista, por causas imputables a la misma, incumpla la ejecución parcial de las prestaciones definidas en el
+contrato, se podrá establecer penalidades, si así se recoge en el apartado T) del Cuadro de Características.
+
+
+                                               12
+=== PÁGINA 16 ===
+La empresa adjudicataria queda obligada al cumplimiento del plazo de ejecución del contrato y de los plazos
+parciales fijados por la Fundación.
+
+Si llegado el término de cualquiera de los plazos citados, la empresa contratista hubiera incurrido en mora por
+causas imputables al mismo, la Fundación podrá optar por la resolución del contrato o por la imposición de
+penalidades económicas. Estas ascenderán a  las cuantías establecidas en  el apartado T) del Cuadro de
+Características.
+
+Si el retraso fuera producido por motivos no imputables a la empresa contratista, se estará a lo dispuesto en el
+artículo 195.2 de la LCSP.
+
+En todo caso, la constitución en mora de la empresa contratista no requerirá interpelación o intimación previa por
+parte de la Fundación.
+
+13.5.- DAÑOS Y PERJUICIOS.
+En los supuestos de incumplimiento parcial o cumplimiento defectuoso o de demora en la ejecución en que no
+esté prevista penalidad o en que estándolo la misma no cubriera los daños causados a la Fundación, ésta exigirá a
+la empresa contratista la indemnización por daños y perjuicios.
+
+13.6.- NORMAS GENERALES RELATIVAS AL TRABAJO CONTRATADO.
+
+13.6.1.- La empresa queda obligada a aportar, para la realización del servicio o prestación, el equipo y medios
+auxiliares que sean precisos para la buena ejecución de aquél en los plazos convenidos en el contrato.
+
+La Fundación podrá rechazar cualquier elemento que considere inadecuado, con el derecho de la empresa a
+reclamar frente a tal resolución ante la Fundación en el plazo de diez días naturales, contados a partir de la
+notificación que por medios electrónicos le haga por escrito la Dirección.
+
+13.6.2.- El personal adscrito a la prestación del servicio dependerá exclusivamente de la empresa adjudicataria,
+única que ostentará los derechos y obligaciones inherentes a su condición de empleadora. A tales efectos, la
+empresa adjudicataria asumirá las siguientes obligaciones:
+
+         a) Corresponderá exclusivamente a la empresa adjudicataria la selección del personal que, reuniendo los
+        requisitos de titulación y experiencia exigidos formará parte del equipo de trabajo adscrito a la ejecución
+        del contrato, sin perjuicio de la verificación por parte de la Fundación del cumplimiento de aquellos
+         requisitos.
+
+        b) La empresa adjudicataria procurará que exista estabilidad en el equipo de trabajo, y que las variaciones
+       en su composición sean puntuales y obedezcan a razones justificadas, en orden a no alterar el buen
+       funcionamiento del servicio, informando en todo momento a la Fundación.
+
+         c) La empresa adjudicataria asume la obligación de ejercer de modo real, efectivo y continuo, sobre el
+        personal integrante del equipo de trabajo encargado de la ejecución del contrato, el poder de dirección
+        inherente a toda empresa. En particular asumirá la negociación y pago de los salarios, la concesión de
+        permisos, licencias y vacaciones, las sustituciones del personal en casos de baja o ausencia, las obligaciones
+        legales en materia de Seguridad Social, incluido el abono de cotizaciones y el pago de prestaciones cuando
+        proceda, las obligaciones legales en materia de prevención de riesgos laborales, el ejercicio de la potestad
+         disciplinaria, así como cuantos derechos y obligaciones se deriven de la relación contractual entre las
+        partes empleada y empleadora.
+
+        d) La empresa adjudicataria velará especialmente porque el personal adscrito a la ejecución del contrato
+        desarrolle su actividad sin extralimitarse en las funciones desempeñadas respecto de la actividad
+        delimitada en los pliegos como objeto del contrato.
+
+        e) La empresa adjudicataria deberá designar al menos una persona coordinadora técnica o responsable,
+        perteneciente a su plantilla de personal, que tendrá entre sus obligaciones las siguientes:
+
+
+
+                                               13
+=== PÁGINA 17 ===
+                  1. Actuar como persona interlocutora de  la empresa adjudicataria frente a  la Fundación
+               canalizando la comunicación entre la empresa contratista y el personal integrante del equipo de
+                trabajo adscrito al contrato, de un lado, y la «entidad contratante», de otro lado, en todo lo
+                 relativo a las cuestiones derivadas de la ejecución del contrato.
+
+                  2. Distribuir el trabajo entre el personal encargado de la ejecución del contrato, e impartirle las
+              órdenes e instrucciones de trabajo que sean necesarias en relación con la prestación del servicio
+                contratado.
+
+                  3. Supervisar el correcto desempeño por parte del personal integrante del equipo de trabajo de
+                  las funciones que tiene encomendadas, así como controlar la asistencia de dicho personal al
+              puesto de trabajo.
+
+                  4. Organizar el régimen de vacaciones del personal adscrito a la ejecución del contrato, debiendo
+              a tal efecto coordinarse adecuadamente la empresa adjudicataria con la Fundación a efectos de
+             no alterar el buen funcionamiento del servicio.
+
+                  5. Informar a  la Fundación acerca de  las variaciones, ocasionales o permanentes, en  la
+              composición del equipo de trabajo adscrito a la ejecución del contrato.
+
+13.6.3.- La empresa adjudicataria estará obligada a ejecutar  el contrato en sus propias dependencias o
+instalaciones, salvo que la necesidad de prestar los servicios en dependencias de la Fundación estuviera prevista
+en la Carátula o en el Pliego de Prescripciones Técnicas, y así se hubiera autorizado expresamente. En este caso, la
+Fundación pondrá a disposición de la empresa adjudicataria espacios de trabajo diferenciados de los que ocupa el
+personal empleado público, correspondiendo a la empresa adjudicataria velar por el respeto por parte de su
+personal trabajador adscrito a tales servicios de la ubicación asignada.
+
+Si la naturaleza del objeto del contrato demanda que los servicios se presten de manera continuada en
+instalaciones ubicadas en los centros de trabajo de la Fundación, la empresa adjudicataria vendrá obligada,
+además, a acreditar, con carácter previo al inicio de la prestación, la afiliación y alta en la Seguridad Social del
+personal adscrito a la ejecución del contrato.
+
+13.6.4.- Propiedad de los trabajos. Los trabajos realizados en cualquiera de sus fases serán propiedad de la
+Fundación y ésta, en consecuencia, podrá recabar en cualquier momento la entrega de parte de las prestaciones,
+siempre que sea compatible con el programa definitivo de elaboración y no afecte al correcto desarrollo de los
+trabajos. En particular, conforme al apartado 3.6 del PPTP, la empresa adjudicataria entregará a la Fundación los
+archivos finales y editables, así como los materiales brutos y los recursos utilizados para su elaboración; las
+coberturas fotográficas y audiovisuales realizadas alimentarán el Banco de imágenes de Mobility Lab, y la empresa
+adjudicataria gestionará adecuadamente los derechos de uso de todos los materiales.
+
+13.6.5.- Propiedad industrial e intelectual. Salvo previsión expresa en contrario, en los trabajos susceptibles de
+generar o afectar a derechos de propiedad industrial o intelectual, la empresa adjudicataria será plena responsable
+de la originalidad de la idea propuesta respecto a cualquier tercero. Igualmente garantizará y asumirá los costes
+por la disponibilidad de todos los elementos sujetos a propiedad industrial o intelectual utilizados.
+
+Con la presente contratación, la Fundación contratante adquiere todos los derechos de propiedad industrial e
+intelectual susceptibles de aplicación industrial o explotación económica sobre las obras, contenidos y materiales
+creados en ejecución del contrato (textos, diseños, imágenes, piezas audiovisuales, etc.). Estos derechos se
+entienden adquiridos para la Fundación por el plazo más amplio previsto en la legislación actual hasta su
+incorporación al dominio público.
+
+Tales derechos se adquieren en régimen de exclusiva, sobre cualquier modalidad de explotación y/o soporte
+existente a la fecha, y con un ámbito territorial que se extiende a todos los países del mundo sin excepción. En
+consecuencia, se reserva el formato original de producción y la facultad de llevar a cabo cuantas reproducciones
+considere conveniente para su difusión, exhibición o cualquier otra forma de divulgación o explotación. En
+particular, los derechos de propiedad intelectual cuya titularidad corresponde a la Fundación son los derechos de
+reproducción, distribución, comunicación pública, transformación de la obra creada y demás que puedan ser
+susceptibles de explotación económica.
+
+
+                                               14
+=== PÁGINA 18 ===
+La empresa contratista o cualquiera de las personas que hayan intervenido en la elaboración no podrán utilizar el
+trabajo para sí, ni proporcionar a terceros fragmentos de este, de la filiación, textos, dibujos, o fotografías del
+trabajo contratado, ni podrán publicar total o parcialmente el contenido de este sin consentimiento expreso y
+escrito de la Fundación titular. En todo caso, la empresa contratista será responsable de los daños y perjuicios que
+se deriven del incumplimiento de estas obligaciones. La totalidad de los materiales que resulten de la realización
+de los trabajos objeto del contrato serán igualmente propiedad de la Fundación. La empresa adjudicataria se
+compromete a suscribir cuantos documentos le requiera la Fundación para hacer efectiva la adquisición por ésta
+de todos los derechos de propiedad industrial e intelectual.
+
+13.6.6.- Regla de indemnidad.  Si a consecuencia del incumplimiento por  la empresa adjudicataria de las
+obligaciones asumidas en virtud de esta cláusula, la Fundación fuera condenada al pago de cantidades con carácter
+solidario con la empresa adjudicataria, se repercutirá en ésta la suma satisfecha, a cuyos efectos la Fundación se
+reserva el ejercicio de cualesquiera acciones, administrativas o judiciales, que sean adecuadas y convenientes hasta
+la total recuperación de las cantidades pagadas.
+13.7.- TRABAJOS DEFECTUOSOS O MAL EJECUTADOS.
+13.7.1.- La empresa contratista responderá de la correcta realización de los trabajos contratados y de los defectos
+que en ellos hubiere, sin que sea eximente ni le dé derecho alguno la circunstancia de que la representación de la
+Fundación los haya examinado o reconocido durante su elaboración o aceptado en comprobaciones, valoraciones
+o certificaciones parciales.
+
+13.7.2.- Quedará exenta de responsabilidad cuando el trabajo defectuoso o mal ejecutado sea consecuencia
+inmediata y directa de una orden de la Fundación.
+
+13.7.3.- En el caso de que la Fundación estimase incumplidas las prescripciones técnicas del contrato, se estará a
+lo dispuesto en el artículo 203 RGLCAP y en el supuesto de que la prestación no reúna las condiciones necesarias
+para su recepción, se estará a lo dispuesto en el artículo 204 RGLCAP y cláusula 13.14 del presente pliego.
+
+13.8.- ABONOS A LA EMPRESA CONTRATISTA.
+La empresa contratista tendrá derecho al abono, con arreglo a los precios convenidos, de las prestaciones que
+realmente ejecute con arreglo a las condiciones establecidas en el contrato y sus modificaciones, si las hubiera. El
+pago del precio de la prestación objeto de este contrato se realizará de acuerdo con la forma establecida en el
+apartado U) del Cuadro de Características.
+
+Para el caso de que el contrato se ejecute mediante prestaciones sucesivas se autoriza la realización de pagos
+parciales, siempre y cuando dichas prestaciones parciales se realicen en los plazos previstos y de acuerdo con lo
+previsto en los artículos 300 y 301 de la LCSP.
+
+En cumplimiento de lo previsto en el Decreto Foral 67/2014 de 30 de diciembre, la empresa contratista podrá
+presentar las correspondientes facturas en formato electrónico.
+
+La Fundación tendrá la obligación de abonar el precio dentro del plazo de los treinta días siguientes a la fecha de
+aprobación de los documentos que acrediten la conformidad con lo dispuesto en el contrato de las prestaciones
+realizadas, sin perjuicio de lo establecido en el apartado 4 del artículo 210 de la LCSP, y, si se demorase, deberá
+abonar a la empresa contratista, a partir del cumplimiento de dicho plazo, los intereses de demora y la
+indemnización por los costes de cobro en los términos previstos en la Ley 3/2004, de 29 de diciembre, por la que
+se establecen medidas de lucha contra la morosidad en las operaciones comerciales, según dispone el artículo
+198.4 de la LCSP.
+
+La valoración de los trabajos se ajustará a lo dispuesto en los artículos 199 y 200 del RGLCAP.
+
+13.9.- OBLIGACIONES DE LA EMPRESA CONTRATISTA DE CARÁCTER ESPECÍFICO Y GASTOS EXIGIBLES.
+
+Además de  las  obligaciones  generales  derivadas  del régimen  jurídico  del presente  contrato,  existirán
+específicamente las siguientes obligaciones:
+
+
+                                               15
+=== PÁGINA 19 ===
+         a) EN MATERIA MEDIOAMBIENTAL, SOCIAL Y LABORAL. La empresa contratista está obligada  al
+       cumplimiento de las disposiciones vigentes en materia medioambiental, social y laboral establecidas en el
+       derecho de la Unión Europea, el derecho nacional, los convenios colectivos o por las disposiciones de
+       derecho internacional medioambiental, social y laboral que vinculen al Estado y en particular las
+        establecidas en el anexo II de la LCSP.
+
+       En particular:
+
+                  1. Cuando las prestaciones a desarrollar estén sujetas a ordenanza laboral o convenio colectivo
+              vendrá obligado a cumplir con las disposiciones de la ordenanza laboral y convenio colectivo
+               correspondiente.
+
+                  2. La empresa adoptará cuantas medidas en el trabajo fueren de pertinente obligación o
+                necesarias en orden a la prevención de los riesgos laborales. Cumplirá así mismo las obligaciones
+             en materia de prevención de riesgos laborales establecidas por la normativa vigente y antes del
+                   inicio de la actividad contratada deberá acreditar el cumplimiento de las siguientes obligaciones:
+
+             La evaluación de riesgos y planificación de la actividad preventiva correspondiente a la
+                         actividad contratada.
+
+             La formación e información en materia preventiva al personal que va a emplear en la
+                       ejecución del contrato.
+
+             Justificante de la entrega de equipos de protección individual, que, en su caso, fueran
+                        necesarios.
+
+                  3. Si la empresa subcontrata parte de los trabajos deberá exigir a las subcontratas los justificantes
+             de las obligaciones anteriores y entregarlos a la Fundación contratante. Las empresas deberán, así
+              mismo,  poner  en  conocimiento  del  personal  coordinador  de  seguridad  y  salud  las
+               subcontrataciones realizadas con carácter previo al inicio de los trabajos.
+
+                  4. En el caso de accidente o perjuicio de cualquier género ocurrido a los/las operarios/as con
+               ocasión del ejercicio de los trabajos, cumplirá lo dispuesto en las normas vigentes bajo su
+                responsabilidad, sin que ésta alcance en modo alguno a la Fundación.
+
+                  5. Cuando lo señale así el apartado W) del Cuadro de Características por imponerlo una norma
+                   legal, un convenio colectivo o un acuerdo de negociación colectiva de eficacia general, la empresa
+                adjudicataria deberá subrogarse como empleadora en las relaciones laborales respecto  al
+               personal trabajador al que afecte. En cumplimiento de lo previsto en el artículo 130 de la LCSP, se
+                incluye en el Pliego de Prescripciones Técnicas la información sobre las condiciones de los
+                contratos del personal al que afecte la subrogación.
+
+b) PROGRAMA DE TRABAJO. En los contratos de servicios que sean de tracto sucesivo, siempre que se haga constar
+expresamente esta obligación en el apartado AB) del Cuadro de Características, la empresa contratista está
+obligada a presentar un programa de trabajo que desarrolle el presentado con su proposición, en el plazo de quince
+días a contar desde la notificación de la adjudicación del contrato, que será aprobado por el órgano de contratación.
+El plan presentado por la empresa adjudicataria será documento contractual a todos los efectos.
+
+El órgano de contratación resolverá sobre el plan de trabajo en los diez días posteriores a su presentación o
+impondrá, en su caso, la introducción de modificaciones o el cumplimiento de determinadas prescripciones,
+siempre que no contravengan las cláusulas del contrato.
+
+Mientras no se apruebe el programa de trabajo presentado por la empresa contratista, regirá el presentado por la
+empresa licitadora en la fase de licitación.
+
+La Fundación podrá acordar no dar curso al pago de las correspondientes facturas hasta que la empresa contratista
+haya presentado en debida forma el programa de trabajo, sin que ello pueda originar derecho al cobro de intereses
+de demora por retraso en el pago de dichas facturas.
+
+
+                                               16
+=== PÁGINA 20 ===
+c) GASTOS NECESARIOS PARA LA EJECUCIÓN. Son de cuenta de la empresa contratista los gastos que se requieran
+para la obtención de licencias, documentos o cualquier información de organismos oficiales o particulares.
+Asimismo, los impuestos, derechos, tasas o compensaciones y demás gravámenes o gastos que resulten de
+aplicación según las disposiciones vigentes en la forma y cuantía que éstas señalen.
+
+A la empresa adjudicataria le corresponde la obtención de todas las autorizaciones y licencias, tanto oficiales como
+particulares, que se requieran para la realización de la prestación.
+
+d) COLABORACIÓN CON LA FUNDACIÓN CONTRATANTE. Habrá de facilitarse a la Fundación, sin ningún coste
+adicional cuantos servicios profesionales se estimen necesarios por ésta para el correcto desarrollo y cumplimiento
+del objeto del contrato, como asistencia a reuniones explicativas, información al público, etc.
+
+e) CRITERIOS LINGÜÍSTICOS. La empresa adjudicataria del contrato y las posibles empresas subcontratistas deberán
+observar en la ejecución del contrato la cooficialidad de ambos idiomas, euskera y castellano, sujetando su
+actividad a los criterios de bilingüismo y de respeto a los derechos lingüísticos de los ciudadanos y ciudadanas, de
+acuerdo con las disposiciones recogidas en el Estatuto de Autonomía del País Vasco, la Ley 10/1982 de
+Normalización del Uso del Euskera, el Decreto 86/1997 que regula los procesos de normalización de  la
+Administración Pública de Euskadi y los Planes de Normalización del Uso del Euskera de la Diputación Foral de
+Álava.
+13.10.- CONDICIONES ESPECIALES DE EJECUCIÓN.
+La empresa contratista adjudicataria atenderá los requerimientos de información que la Fundación le realice al
+objeto de dar cumplimiento a las obligaciones del capítulo III de la Norma Foral 1/2017, de 8 de febrero, de
+transparencia, participación ciudadana y buen gobierno del Sector Público del Territorio Histórico de Álava, y
+aplicará en la ejecución del contrato las condiciones especiales de carácter social, ético, medioambiental o de otro
+orden vinculadas al objeto del contrato que, se hayan especificado en el apartado W) del Cuadro de Características.
+
+13.11.- CESIÓN DEL CONTRATO Y SUBCONTRATACIÓN.
+En materia de cesión del contrato se estará a lo previsto en el artículo 214 de la LCSP. En cuanto a la contratación
+por la empresa adjudicataria de la realización parcial del contrato con terceros estará sujeta a los requisitos
+establecidos en el artículo 215 de la LCSP, así como el pago a empresas subcontratistas y suministradoras deberá
+ajustarse a lo dispuesto en el artículo 216 de la LCSP.
+
+El porcentaje máximo de subcontratación será el establecido en el apartado X) del Cuadro de Características, y si
+así señala en él las empresas licitadoras deberán indicar en la oferta la parte del contrato que tengan previsto
+subcontratar, señalando su importe, y el nombre o el perfil empresarial, definido por referencia a las condiciones
+de solvencia profesional o técnica, de las empresas subcontratistas a los que se vaya a encomendar su realización.
+
+En todo caso, la empresa contratista deberá comunicar por escrito, tras la adjudicación del contrato y, a más tardar,
+cuando inicie la ejecución de éste, al órgano de contratación la intención de celebrar los subcontratos, señalando
+la parte de la prestación que se pretende subcontratar y la identidad, datos de contacto y representante o
+representantes legales de la empresa subcontratista, y justificando suficientemente la aptitud de ésta para
+ejecutarla por referencia a los elementos técnicos y humanos de que dispone y a su experiencia, y acreditando que
+la misma no se encuentra incursa en prohibición de contratar, así como cualquier modificación que sufra esta
+información durante la ejecución del contrato principal, y toda la información necesaria sobre las nuevas empresas
+subcontratistas.
+
+13.12.- MODIFICACIÓN DEL CONTRATO.
+El presente contrato no prevé modificaciones, según el apartado Y) del Cuadro de Características. Solo podrá
+modificarse por razones de interés público en los supuestos no previstos del artículo 205 de la LCSP y de acuerdo
+con el procedimiento regulado en el artículo 207 de la LCSP.
+
+En estos casos, las modificaciones acordadas por el órgano de contratación serán obligatorias para la empresa
+contratista, excepto en los supuestos de modificación del contrato recogidos en el artículo 205, que únicamente
+
+
+
+                                               17
+=== PÁGINA 21 ===
+serán obligatorias cuando impliquen, aislada o conjuntamente, una alteración en su cuantía que no exceda del 20
+por ciento del precio inicial del contrato, IVA excluido
+
+13.13.- SUSPENSIÓN DEL CONTRATO.
+En materia de suspensión se estará a lo señalado en el artículo 208 de la LCSP y 103 RGLCAP.
+
+En los supuestos de suspensión parcial o total, temporal o definitiva, se levantará la correspondiente Acta de
+Suspensión, en la que se hará constar el acuerdo de la Fundación que originó la suspensión, las circunstancias que
+la han ocasionado y la situación de hecho en la ejecución del contrato, definiéndose concretamente la parte o
+partes o la totalidad de las prestaciones afectadas por aquélla.
+
+Acordada la suspensión, la Fundación abonará a la empresa contratista los daños y perjuicios efectivamente
+sufridos por ésta con sujeción a las reglas señaladas en el artículo 208.2 de la LCSP.
+
+13.14.- RECEPCIÓN Y LIQUIDACIÓN DEL CONTRATO.
+La recepción se realizará conforme a lo dispuesto en los artículos 210 y 311 de la LCSP.
+
+13.14.1.- El contrato se entenderá cumplido por la empresa contratista cuando ésta haya realizado, de acuerdo
+con los términos de este y a satisfacción de la Fundación, la totalidad de su prestación.
+
+Su constatación exigirá por parte de la Fundación un acto formal y positivo de recepción o conformidad dentro del
+mes siguiente de haberse producido la entrega o realización del objeto del contrato, o en el plazo que se determina
+en el apartado Z) de la Carátula.
+
+La empresa contratista deberá entregar los trabajos realizados dentro del plazo estipulado, efectuándose por la
+representación del órgano de contratación, en su caso, un examen de la documentación presentada y si estimase
+cumplidas las prescripciones técnicas propondrá que se lleve a cabo la recepción, levantándose entonces el acta
+correspondiente.
+
+El órgano de contratación determinará si la prestación realizada por la empresa contratista se ajusta a las
+prescripciones establecidas para su ejecución y cumplimiento, disponiendo para tal fin de las prerrogativas
+establecidas en los artículos 190 y 191 de la LCSP, requiriendo, en su caso, la realización de las prestaciones
+contratadas y la subsanación de los defectos observados con ocasión de su recepción. Si los trabajos efectuados
+no se adecuan a la prestación contratada, como consecuencia de vicios o defectos imputables a la empresa
+contratista, podrá rechazar la misma quedando exento de la obligación de pago o teniendo derecho, en su caso, a
+la recuperación del precio satisfecho.
+
+13.14.2.- Dentro del plazo de treinta días a contar desde la fecha del acta de recepción, deberá, en su caso,
+acordarse y ser notificada a la empresa contratista la liquidación correspondiente del contrato y abonársele, en su
+caso, el saldo resultante.
+
+13.15.- PLAZO DE GARANTÍA.
+A partir de la fecha del acta de recepción, comenzará a contar el plazo de garantía que figura en el apartado AA)
+del Cuadro de Características, transcurrido el cual, sin objeciones por parte de la Fundación, quedará extinguida la
+responsabilidad de la empresa contratista, salvo la responsabilidad por vicios ocultos, procediéndose a la
+devolución o cancelación de la garantía y, en su caso, al pago de las obligaciones pendientes.
+
+Si durante el plazo de garantía se acreditase la existencia de vicios o defectos en los trabajos efectuados, la
+Fundación tendrá derecho a reclamar a la empresa contratista la subsanación de estos.
+
+Terminado el plazo de garantía sin que la Fundación haya formalizado alguno de los reparos o la denuncia a que se
+refiere los apartados 1 y 3 del artículo 305 de la LCSP, la empresa contratista quedará exenta de responsabilidad
+por razón de los bienes suministrados y se procederá a la devolución de la garantía.
+
+
+
+                                               18
+=== PÁGINA 22 ===
+Transcurrido un año desde la fecha de terminación del contrato, y vencido el plazo de garantía, sin que la recepción
+formal y la liquidación hubiesen tenido lugar por causas no imputables a la empresa contratista, se procederá, sin
+más demora, a la devolución o cancelación de la garantía, una vez depuradas las responsabilidades a que se refiere
+el artículo 110 de la LCSP
+
+13.16.- RESOLUCIÓN DEL CONTRATO.
+La resolución del contrato tendrá lugar en los supuestos que se señalan en los artículos 211 y 313 de la LCSP y se
+acordará por el órgano de contratación, de oficio o a instancia de la empresa contratista, mediante procedimiento
+en el que se garantice la audiencia de éste y con los efectos previstos en el artículo 212, 213 y 313 de la LCSP.
+
+Salvo que se hayan establecido penalidades por su incumplimiento en el apartado T) del Cuadro de Características,
+las condiciones especiales de ejecución especificadas en el apartado W) del Cuadro de Características tendrán
+carácter de obligaciones esenciales del contrato a efectos de lo previsto en el artículo 211.f) de la LCSP.
+
+Asimismo, se considerará a dichos efectos obligación esencial del contrato, el compromiso de adscripción de
+medios personales o materiales suficientes exigido en el apartado J) del Cuadro de Características.
+
+Cuando el contrato se resuelva por culpa de la empresa adjudicataria, le será incautada la garantía definitiva, sin
+perjuicio de la indemnización, en su caso, por daños y perjuicios originados a la Fundación, en lo que excedan del
+importe de garantía incautada
+
+13.17.- CONFIDENCIALIDAD.
+En el supuesto de que la ejecución de la prestación objeto del presente Pliego conlleve la necesidad de acceder a
+datos personales y a tratamientos contenidos en ficheros titularidad de la Fundación, la entidad que resulte
+adjudicataria actuará en calidad de Encargado del Tratamiento de los datos objeto de tratamiento, habida cuenta
+de lo dispuesto en el artículo 28 del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de
+abril de 2016 de Protección de Datos (RGPD), y en su normativa de desarrollo estatal. El tratamiento de datos de
+carácter personal por cuenta de terceros se regulará a través de las cláusulas de confidencialidad preceptivas. Los
+modelos de documentos a completar por la entidad adjudicataria se anexan al presente Pliego, en el Anexo XII.
+
+Asimismo, sin perjuicio de las disposiciones de la LCSP relativas a la publicidad de la adjudicación y a la información
+que deba darse a las empresas candidatas y a las licitadoras, el órgano de contratación no podrá divulgar la
+información facilitada por las empresas que éstas hayan designado como confidencial en el anexo III por razón de
+su vinculación a secretos técnicos o comerciales, exponiendo las razones que justifican dicha vinculación.
+
+
+
+
+
+                                               19
